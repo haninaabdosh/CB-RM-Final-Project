@@ -1,0 +1,28 @@
+stage,n_genomes,removed,note,susceptible,resistant
+amr: raw file,7992,,,,
+amr: ciprofloxacin only,7992,0.0,,,
+amr: laboratory evidence only,7992,0.0,,,
+amr: resistant or susceptible only,7992,0.0,intermediate/other dropped,5567.0,2425.0
+amr: valid genome id,7992,0.0,,5567.0,2425.0
+"amr: dropped conflicting labels, one row per genome",7974,18.0,9293 test rows collapsed; conflicts removed: 18,5560.0,2414.0
+meta: raw file,121249,,,,
+meta: E. coli only,119687,1562.0,,,
+meta: valid genome id,119687,0.0,,,
+meta: unique genome id,119687,0.0,duplicate rows removed: 0,,
+joined labels + metadata,7971,3.0,"111716 E. coli metadata rows had no label (expected, we only need labelled ones)",5557.0,2414.0
+qc: genome status is WGS or Complete,7969,2.0,drops plasmid and deprecated records,5557.0,2412.0
+qc: length between 3 and 8 Mb (missing fails),7946,23.0,"E. coli is about 5 Mb, outside this is a fragment or over-assembly",5536.0,2410.0
+qc: at most 500 contigs (missing fails),7918,28.0,very fragmented assemblies give unreliable k-mer sketches,5522.0,2396.0
+"qc: contig N50 at least 10,000 bp (missing passes)",7918,0.0,assembly continuity,5522.0,2396.0
+qc: genome quality flag is not Poor (missing passes),7916,2.0,BV-BRC's own quality flag,5520.0,2396.0
+qc: CheckM contamination at most 10% (missing passes),7916,0.0,mixed cultures,5520.0,2396.0
+qc: CheckM completeness at least 90% (missing passes),7915,1.0,partial assemblies,5519.0,2396.0
+qc: genome status is WGS or Complete,7969,2.0,drops plasmid and deprecated records,5557.0,2412.0
+qc: length between 3 and 8 Mb (missing fails),7946,23.0,"E. coli is about 5 Mb, outside this is a fragment or over-assembly",5536.0,2410.0
+qc: at most 500 contigs (missing fails),7918,28.0,very fragmented assemblies give unreliable k-mer sketches,5522.0,2396.0
+"qc: contig N50 at least 10,000 bp (missing passes)",7918,0.0,assembly continuity,5522.0,2396.0
+qc: genome quality flag is not Poor (missing passes),7916,2.0,BV-BRC's own quality flag,5520.0,2396.0
+qc: CheckM contamination at most 10% (missing passes),7916,0.0,mixed cultures,5520.0,2396.0
+qc: CheckM completeness at least 90% (missing passes),7915,1.0,partial assemblies,5519.0,2396.0
+dedup: dropped BioSamples with conflicting labels,7915,0.0,conflicting BioSamples: 0,5519.0,2396.0
+dedup: one genome per BioSample,7914,1.0,kept lowest genome_id; genomes without BioSample kept: 4269,5519.0,2395.0

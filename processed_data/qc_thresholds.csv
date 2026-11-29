@@ -1,0 +1,15 @@
+stage,n_genomes,removed,note
+qc: genome status is WGS or Complete,7969,2.0,drops plasmid and deprecated records
+qc: length between 3 and 8 Mb (missing fails),7946,23.0,"E. coli is about 5 Mb, outside this is a fragment or over-assembly"
+qc: at most 500 contigs (missing fails),7918,28.0,very fragmented assemblies give unreliable k-mer sketches
+"qc: contig N50 at least 10,000 bp (missing passes)",7918,0.0,assembly continuity
+qc: genome quality flag is not Poor (missing passes),7916,2.0,BV-BRC's own quality flag
+qc: CheckM contamination at most 10% (missing passes),7916,0.0,mixed cultures
+qc: CheckM completeness at least 90% (missing passes),7915,1.0,partial assemblies
+qc: genome status is WGS or Complete,7969,2.0,drops plasmid and deprecated records
+qc: length between 3 and 8 Mb (missing fails),7946,23.0,"E. coli is about 5 Mb, outside this is a fragment or over-assembly"
+qc: at most 500 contigs (missing fails),7918,28.0,very fragmented assemblies give unreliable k-mer sketches
+"qc: contig N50 at least 10,000 bp (missing passes)",7918,0.0,assembly continuity
+qc: genome quality flag is not Poor (missing passes),7916,2.0,BV-BRC's own quality flag
+qc: CheckM contamination at most 10% (missing passes),7916,0.0,mixed cultures
+qc: CheckM completeness at least 90% (missing passes),7915,1.0,partial assemblies
