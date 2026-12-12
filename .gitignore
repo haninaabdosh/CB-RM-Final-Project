@@ -1,0 +1,11 @@
+# Downloaded genome assemblies
+raw_data/genomes/
+raw_data/test_downloads/
+
+# Python environments and cache
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
