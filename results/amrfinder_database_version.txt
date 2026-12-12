@@ -1,0 +1,6 @@
+Running: amrfinder --database_version
+Software directory: '<AMRFinder environment>/bin/'
+Software version: 4.2.7
+Database directory: '<AMRFinder environment>/share/amrfinderplus/data/2026-10-29.1'
+Database version: 2026-10-29.1
+amrfinder took 0 seconds to complete
