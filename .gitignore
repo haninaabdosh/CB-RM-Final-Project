@@ -1,0 +1,32 @@
+# ---- Large data: reproducible from what IS committed, never goes in git ----
+
+# Downloaded genome assemblies (~5 GB for 4,000 genomes)
+raw_data/genomes/
+fasta_gz/
+
+# Unzipped BV-BRC metadata export (~108 MB). The zip in raw_data/ is the committed copy.
+raw_data/BVBRC_genome.csv
+
+# Mash sketches (one .npy per genome) and the distance matrix (251 MB at 7,914 genomes)
+processed_data/mash/sketches/
+processed_data/mash/*.npy
+
+# Feature Set B k-mer matrix
+processed_data/feature_set_b/
+
+# Predictions from the experiment grid (40-60 MB)
+processed_data/results/predictions.csv.gz
+
+# Download logs: append-only, machine-specific
+results/download_logs/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# ---- Editors and OS ----
+.DS_Store
+Thumbs.db
