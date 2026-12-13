@@ -1,0 +1,14 @@
+{
+  "started_utc": "2026-12-13T16:42:29.534353+00:00",
+  "software": "AMRFinderPlus 4.2.7",
+  "database": "/Users/najma/miniforge3/envs/amrfinder/share/amrfinderplus/data/2026-10-29.1",
+  "database_version": "2026-10-29.1",
+  "database_format_version": "4.2.0",
+  "organism": "Escherichia",
+  "plus_mode": true,
+  "manifest": "processed_data/genome_ids_to_download_4000.csv",
+  "requested_genomes": 4000,
+  "workers": 2,
+  "threads_per_worker": 4,
+  "output_directory": "results/amrfinder_full_4000"
+}

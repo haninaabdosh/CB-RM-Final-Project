@@ -48,8 +48,27 @@ for i, genome_id in enumerate(genome_ids, start=1):
     out_file = sketch_dir / f"{genome_id}.npy"
 
     if out_file.exists() and out_file.stat().st_size > 0:
-        skipped += 1
-        continue
+        valid = False
+        try:
+            existing = np.load(out_file, allow_pickle=False)
+            valid = (
+                existing.ndim == 1
+                and 0 < existing.size <= s
+                and existing.dtype == np.uint64
+                and (
+                    existing.size < 2
+                    or np.all(existing[1:] > existing[:-1])
+                )
+            )
+        except (OSError, ValueError, EOFError):
+            valid = False
+
+        if valid:
+            skipped += 1
+            continue
+
+        print(f"Invalid existing sketch; regenerating: {genome_id}")
+        out_file.unlink()
 
     fasta = genome_dir / f"{genome_id}.fna.gz"
     if not fasta.exists():

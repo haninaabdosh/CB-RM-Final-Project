@@ -1,0 +1,17 @@
+{
+  "method": "single",
+  "threshold": 0.008114,
+  "n_clusters": 196,
+  "largest_share": 0.172,
+  "singletons": 98,
+  "v_measure_vs_mlst": 0.8319919037318431,
+  "homogeneity_vs_mlst": 0.7138643046260036,
+  "completeness_vs_mlst": 0.9969661367321843,
+  "singleton_share": 0.0245,
+  "rule_max_cluster_share": 0.2,
+  "rule_min_clusters": 50,
+  "rule_max_singleton_share": 0.2,
+  "selection": "coarsest threshold satisfying both rules; MLST not used to select",
+  "n_genomes": 4000,
+  "created": "2026-12-13T22:33:46"
+}

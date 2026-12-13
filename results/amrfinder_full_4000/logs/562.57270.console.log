@@ -1,0 +1,11 @@
+Running: amrfinder --nucleotide raw_data/genomes/562.57270.fna.gz --organism Escherichia --database /Users/najma/miniforge3/envs/amrfinder/share/amrfinderplus/data/2026-10-29.1 --plus --threads 4 --output results/amrfinder_full_4000/562.57270.tsv.tmp --log results/amrfinder_full_4000/logs/562.57270.amrfinder.log
+Software directory: /Users/najma/miniforge3/envs/amrfinder/bin/
+Software version: 4.2.7
+Database directory: /Users/najma/miniforge3/envs/amrfinder/share/amrfinderplus/data/2026-10-29.1
+Database version: 2026-10-29.1
+AMRFinder translated nucleotide and mutation search
+Running tblastn
+Running blastn
+Running stxtyper
+Making report
+amrfinder took 17 seconds to complete

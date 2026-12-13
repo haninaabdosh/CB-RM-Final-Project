@@ -19,7 +19,7 @@ import mashlite as ml
 # Settings
 manifest_name = "genome_ids_to_download_4000.csv"   # swap this to change the cohort
 k, s = ml.k_default, ml.s_default
-workers = 1                      # processes for the pairwise loop; raise on a multi-core machine
+workers = 4                      # conservative setting for a 10-core, 24 GiB Mac
 
 candidates = [os.environ.get("CB_BASE_DIR"), Path(__file__).resolve().parent]
 base_dir = next((Path(c) for c in candidates if c and (Path(c) / "processed_data").exists()), None)
@@ -49,6 +49,12 @@ def main():
     sketches = [sketches[i] for i in keep]
     missing = len(ids_keep) - len(ids)
     print(f"{len(ids)} genomes with a usable sketch | {missing} of the cohort still missing one")
+
+    if missing != 0 or len(ids) != len(ids_keep):
+        raise RuntimeError(
+            f"Expected {len(ids_keep)} usable sketches, but found {len(ids)}. "
+            "Resolve missing or unusable sketches before building the matrix."
+        )
 
     # A sketch shorter than s means the genome had fewer than s distinct k-mers, so the file
     # was nearly empty or truncated.

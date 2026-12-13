@@ -1,0 +1,46 @@
+{
+  "n_training": 583,
+  "n_per_arm": {
+    "random": 1018,
+    "lineage": 583
+  },
+  "susceptible_shares": [
+    0.5,
+    0.2,
+    0.1,
+    0.05
+  ],
+  "composition": {
+    "0.5": {
+      "susceptible": 292,
+      "resistant": 291
+    },
+    "0.2": {
+      "susceptible": 117,
+      "resistant": 466
+    },
+    "0.1": {
+      "susceptible": 58,
+      "resistant": 525
+    },
+    "0.05": {
+      "susceptible": 29,
+      "resistant": 554
+    }
+  },
+  "n_splits": 5,
+  "n_repeats": 3,
+  "base_seed": 100,
+  "seeds": [
+    100,
+    101,
+    102
+  ],
+  "n_genomes": 4000,
+  "n_susceptible": 2789,
+  "n_resistant": 1211,
+  "n_clusters": 196,
+  "fold_cap_min": 583,
+  "fold_cap_median": 1020,
+  "created": "2026-12-13T22:37:38"
+}
