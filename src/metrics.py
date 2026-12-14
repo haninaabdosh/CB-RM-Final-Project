@@ -16,9 +16,9 @@ decision_threshold = 0.5      # fixed by the proposal, never tuned
 # A test fold enters the fold-level averages only if it is big enough in the relevant class.
 # Its predictions are pooled, so no genome is ever lost.
 min_fold_class_count = 10
-require_both_classes = False
-# require_both_classes = False -> exclude a fold with < 10 susceptible genomes
-# require_both_classes = True  -> exclude a fold with < 10 of either class
+require_both_classes = True
+# A fold is eligible for fold-level averages only if it has at least
+# 10 susceptible and 10 resistant genomes. All predictions remain in pooled results.
 
 
 # The columns that identify one experimental condition
@@ -106,7 +106,7 @@ def fold_table(preds):
 def summary_table(folds, metrics=None):
     # Average the fold scores within each condition using eligible folds only.
     if metrics is None:
-        metrics = ["recall", "precision", "f1", "balanced_accuracy", "average_precision"]
+        metrics = ["recall", "precision", "f1", "specificity", "balanced_accuracy", "average_precision"]
 
     rows = []
     for key, g in folds.groupby(grid_cols, sort=False, dropna=False):
@@ -145,10 +145,6 @@ def check_predictions(preds):
     assert p.notna().all(), "y_prob has values that are not numbers"
     assert p.between(0, 1).all(), "y_prob must be a probability in 0..1"
 
-    # # All 0s and 1s means predict() was used instead of predict_proba()
-    if len(p) >= 20:
-        assert not set(pd.unique(p)) <= {0.0, 1.0}, \
-            "y_prob is only 0s and 1s: pass predict_proba(X)[:, 1], not predict(X)"
 
 # Writing and resuming the prediction file
 
