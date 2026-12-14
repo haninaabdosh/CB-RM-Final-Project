@@ -23,3 +23,20 @@ __pycache__/
 # ---- Editors and operating systems ----
 .DS_Store
 Thumbs.db
+
+# ---- AMRFinderPlus per-genome execution logs ----
+results/amrfinder_full_4000/logs/
+
+# ---- Large generated experiment outputs ----
+results/model_experiments/predictions.csv.gz
+
+# ---- Temporary files and backups ----
+tmp/
+*.backup
+
+# ---- Python caches ----
+**/__pycache__/
+.pytest_cache/
+
+# ---- Raw source archives ----
+raw_data/*.zip

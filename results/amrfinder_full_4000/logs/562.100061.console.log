@@ -5,3 +5,7 @@ Database directory: /Users/najma/miniforge3/envs/amrfinder/share/amrfinderplus/d
 Database version: 2026-10-29.1
 AMRFinder translated nucleotide and mutation search
 Running tblastn
+Running blastn
+Running stxtyper
+Making report
+amrfinder took 21 seconds to complete

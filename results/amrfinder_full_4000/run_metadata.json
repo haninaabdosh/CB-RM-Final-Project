@@ -10,5 +10,8 @@
   "requested_genomes": 4000,
   "workers": 2,
   "threads_per_worker": 4,
-  "output_directory": "results/amrfinder_full_4000"
+  "output_directory": "results/amrfinder_full_4000",
+  "finished_utc": "2026-12-14T07:38:23.467580+00:00",
+  "successful": 4000,
+  "failed": 0
 }

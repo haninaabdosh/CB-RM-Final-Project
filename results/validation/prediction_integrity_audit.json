@@ -1,0 +1,42 @@
+{
+  "audit_timestamp_utc": "2026-12-14T11:46:40.719010+00:00",
+  "prediction_rows": 1728000,
+  "unique_prediction_genomes": 4000,
+  "fold_manifest_rows": 24000,
+  "unique_conditions": 432,
+  "condition_repeat_groups": 432,
+  "condition_fold_groups": 1296,
+  "unmatched_predictions": 0,
+  "incorrect_true_labels": 0,
+  "invalid_probabilities": 0,
+  "duplicate_predictions": 0,
+  "duplicate_manifest_assignments": 0,
+  "genomes_assigned_to_multiple_folds": 0,
+  "condition_repeat_coverage_errors": 0,
+  "condition_fold_coverage_errors": 0,
+  "checks": {
+    "No duplicate fold-manifest assignments": true,
+    "Each genome belongs to one fold per repeat": true,
+    "Every prediction matches its expected test fold": true,
+    "Every true label matches the fold manifest": true,
+    "All prediction probabilities are valid": true,
+    "No duplicate condition/genome predictions": true,
+    "All condition/repeat groups cover 4,000 genomes": true,
+    "All condition/fold groups match expected fold sizes": true
+  },
+  "overall": "PASS",
+  "input_files": {
+    "results/model_experiments/predictions.csv.gz": {
+      "size_bytes": 11440388,
+      "sha256": "3775e344de78b29fc1bdef3ccd7d58d1c90dd138beb65f07c3d85d41f0805018"
+    },
+    "processed_data/folds/random_folds_repeated_preview.csv": {
+      "size_bytes": 345012,
+      "sha256": "1224c864306785ac17e9bb8ad514f1a16b07bb25db1be472dd64e8d1bc3c2169"
+    },
+    "processed_data/folds/group_folds_repeated_preview.csv": {
+      "size_bytes": 345012,
+      "sha256": "65b1a15c92157435367b362f5c5b2f7da03954d0e785d9c92e88f902a9234c9e"
+    }
+  }
+}

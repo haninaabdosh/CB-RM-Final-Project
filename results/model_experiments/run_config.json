@@ -1,0 +1,34 @@
+{
+  "feature_sets": [
+    "AMR",
+    "Quinolone",
+    "All_annotations"
+  ],
+  "models": [
+    "LogisticRegression",
+    "RandomForest"
+  ],
+  "strategies": [
+    "Baseline",
+    "ClassWeighting",
+    "SMOTEN"
+  ],
+  "susceptible_shares": [
+    50,
+    20,
+    10,
+    5
+  ],
+  "splits": [
+    "Random",
+    "Lineage-aware"
+  ],
+  "repeats": 3,
+  "folds": 3,
+  "training_size": 849,
+  "decision_threshold": 0.5,
+  "logistic_regression_max_iter": 2000,
+  "random_forest_estimators": 200,
+  "smoten_k_neighbors": 5,
+  "positive_class": "Susceptible"
+}

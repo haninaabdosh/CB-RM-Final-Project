@@ -1,0 +1,827 @@
+Element symbol,description,annotation_types,scopes,methods,genomes_present,prevalence_percent
+aac(3)-IId,aminoglycoside N-acetyltransferase AAC(3)-IId,AMR,core,BLASTX; EXACTX; PARTIAL_CONTIG_ENDX,251,6.275
+aac(3)-IIe,aminoglycoside N-acetyltransferase AAC(3)-IIe,AMR,core,BLASTX; EXACTX; PARTIAL_CONTIG_ENDX,183,4.575
+aac(3)-IIg,aminoglycoside N-acetyltransferase AAC(3)-IIg,AMR,core,EXACTX,1,0.025
+aac(3)-IV,AAC(3)-IV family aminoglycoside N-acetyltransferase,AMR,core,BLASTX,2,0.05
+aac(3)-IVa,aminoglycoside N-acetyltransferase AAC(3)-IVa,AMR,core,BLASTX; EXACTX,156,3.9
+aac(3)-VIa,aminoglycoside N-acetyltransferase AAC(3)-VIa,AMR,core,EXACTX,26,0.65
+aac(6')-IIc,aminoglycoside N-acetyltransferase AAC(6')-IIc,AMR,core,EXACTX,1,0.025
+aac(6')-Ib,AAC(6')-Ib family aminoglycoside 6'-N-acetyltransferase,AMR,core,BLASTX; EXACTX; PARTIAL_CONTIG_ENDX,10,0.25
+aac(6')-Ib',aminoglycoside N-acetyltransferase AAC(6')-Ib',AMR,core,EXACTX,5,0.125
+aac(6')-Ib-cr,fluoroquinolone-acetylating aminoglycoside 6'-N-acetyltransferase AAC(6')-Ib-cr,AMR,core,BLASTX; PARTIALX; PARTIAL_CONTIG_ENDX,3,0.075
+aac(6')-Ib-cr5,fluoroquinolone-acetylating aminoglycoside 6'-N-acetyltransferase AAC(6')-Ib-cr5,AMR,core,ALLELEX,278,6.950000000000001
+aac(6')-Ib3,aminoglycoside N-acetyltransferase AAC(6')-Ib3,AMR,core,ALLELEX,10,0.25
+aac(6')-Ib4,aminoglycoside N-acetyltransferase AAC(6')-Ib4,AMR,core,ALLELEX,3,0.075
+aac(6')-Il,aminoglycoside N-acetyltransferase AAC(6')-Il,AMR,core,EXACTX,3,0.075
+aacA16,AAC(6')-Ia family aminoglycoside 6'-N-acetyltransferase AacA16,AMR,core,ALLELEX,2,0.05
+aadA1,ANT(3'')-Ia family aminoglycoside nucleotidyltransferase AadA1,AMR,core,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,634,15.85
+aadA11,ANT(3'')-Ia family aminoglycoside nucleotidyltransferase AadA11,AMR,core,EXACTX,1,0.025
+aadA13,ANT(3'')-Ia family aminoglycoside nucleotidyltransferase AadA13,AMR,core,EXACTX,1,0.025
+aadA16,ANT(3'')-Ia family aminoglycoside nucleotidyltransferase AadA16,AMR,core,EXACTX,5,0.125
+aadA2,ANT(3'')-Ia family aminoglycoside nucleotidyltransferase AadA2,AMR,core,BLASTX; EXACTX; PARTIALX; PARTIAL_CONTIG_ENDX,308,7.7
+aadA22,ANT(3'')-Ia family aminoglycoside nucleotidyltransferase AadA22,AMR,core,BLASTX; EXACTX; PARTIAL_CONTIG_ENDX,50,1.25
+aadA25,ANT(3'')-Ia family aminoglycoside nucleotidyltransferase AadA25,AMR,core,BLASTX; EXACTX,19,0.475
+aadA31,ANT(3'')-Ia family aminoglycoside nucleotidyltransferase AadA31,AMR,core,BLASTX,1,0.025
+aadA4,ANT(3'')-Ia family aminoglycoside nucleotidyltransferase AadA4,AMR,core,EXACTX,2,0.05
+aadA5,ANT(3'')-Ia family aminoglycoside nucleotidyltransferase AadA5,AMR,core,BLASTX; EXACTX; PARTIALX; PARTIAL_CONTIG_ENDX,630,15.75
+aadA7,ANT(3'')-Ia family aminoglycoside nucleotidyltransferase AadA7,AMR,core,BLASTX,2,0.05
+aadA8,ANT(3'')-Ia family aminoglycoside nucleotidyltransferase AadA8,AMR,core,BLASTX,1,0.025
+aaiC,type VI secretion system protein AaiC/Hcp2,VIRULENCE,plus,BLASTX; EXACTX,8,0.2
+aap,dispersin Aap,VIRULENCE,plus,BLASTX; EXACTX,34,0.8500000000000001
+aar,AggR-activated transcriptional regulator Aar,VIRULENCE,plus,BLASTX; EXACTX,17,0.42500000000000004
+aatA,dispersin export ABC transporter outer membrane protein AatA,VIRULENCE,plus,BLASTX; EXACTX,16,0.4
+acrB_R717L,Escherichia azithromycin/clarithromycin/erythromycin resistant AcrB,AMR,core,POINTX,2,0.05
+acrF,multidrug efflux RND transporter permease subunit AcrF,AMR,plus,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,3981,99.52499999999999
+acrR_A164DfsTer20,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_A38RfsTer29,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_A47IfsTer22,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_A47QfsTer42,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_C117Ter,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,2,0.05
+acrR_D139TfsTer2,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_D193insTer26,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_D84SfsTer13,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_E104RfsTer28,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_E111PfsTer17,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,3,0.075
+acrR_E111Ter,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,2,0.05
+acrR_E11Ter,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_E190RfsTer20,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,3,0.075
+acrR_E36Ter,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,4,0.1
+acrR_E64Ter,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_E67Ter,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,10,0.25
+acrR_E91Ter,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_F185AfsTer3,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_F24SfsTer49,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_F52SfsTer3,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_G28R,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,4,0.1
+acrR_H95SfsTer3,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_I112YfsTer19,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,10,0.25
+acrR_I70YfsTer2,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_K80NfsTer9,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,6,0.15
+acrR_K80RfsTer14,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_K80Ter,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,2,0.05
+acrR_L109YfsTer28,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,11,0.27499999999999997
+acrR_L145SfsTer3,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_L198Ter,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_L203PfsTer7,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,3,0.075
+acrR_L21GfsTer16,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_L73LNSTer,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_N210Ter,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_P182RfsTer62,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,4,0.1
+acrR_P85HfsTer4,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,2,0.05
+acrR_Q10Ter,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,3,0.075
+acrR_Q128Ter,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_Q130Ter,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_Q14Ter,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_Q183AfsTer3,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,2,0.05
+acrR_Q26Ter,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_Q27HfsTer59,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_Q27RfsTer46,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_Q27Ter,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,2,0.05
+acrR_Q78Ter,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_Q7Ter,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_R106HfsTer20,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_R192HfsTer53,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_R45C,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,5,0.125
+acrR_S25AfsTer26,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_S30HfsTer59,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_S31IfsTer5,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_S68TerfsTer0,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_T207RfsTer37,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,3,0.075
+acrR_T32HfsTer4,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_T5N,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,16,0.4
+acrR_V125insTer26,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_V29GfsTer7,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,12,0.3
+acrR_V29YfsTer44,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,23,0.575
+acrR_W178Ter,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,4,0.1
+acrR_W50Ter,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,3,0.075
+acrR_W63Ter,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,3,0.075
+acrR_Y138Ter,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+acrR_Y170Ter,Escherichia ampicillin/chloramphenicol/fluoroquinolone/rifampin/tetracycline resistant AcrR,AMR,core,POINTX,1,0.025
+afaC,AfaC-I/III family usher protein,VIRULENCE,plus,BLASTX; EXACTX,230,5.75
+agg3B,aggregative adherence fimbria 3 minor subunit Agg3B,VIRULENCE,plus,EXACTX,5,0.125
+agg3C,aggregative adherence fimbria 3 usher protein Agg3C,VIRULENCE,plus,BLASTX,5,0.125
+agg3D,aggregative adherence fimbria 3 chaperone Agg3D,VIRULENCE,plus,BLASTX,5,0.125
+agg4A,aggregative adherence fimbria 4 major subunit Agg4A/HdaA,VIRULENCE,plus,EXACTX,1,0.025
+agg4D,aggregative adherence fimbria 4 chaperone Agg4D/HdaD,VIRULENCE,plus,BLASTX,1,0.025
+agg5A,aggregative adherence fimbria V major subunit Agg5A,VIRULENCE,plus,BLASTX,2,0.05
+aggA,aggregative adherence fimbria I major subunit AggA,VIRULENCE,plus,BLASTX; EXACTX,12,0.3
+aggB,aggregative adherence fimbria I minor subunit AggB,VIRULENCE,plus,BLASTX; EXACTX,12,0.3
+aggC,aggregative adherence fimbria I usher protein AggC,VIRULENCE,plus,BLASTX,12,0.3
+aggD,aggregative adherence fimbria I chaperone AggD,VIRULENCE,plus,BLASTX; EXACTX,12,0.3
+aggR,aggregative adherence transcriptional regulator AggR,VIRULENCE,plus,BLASTX; EXACTX; PARTIALX; PARTIAL_CONTIG_ENDX,15,0.375
+air,inverse autotransporter adhesin EaeX/Air,VIRULENCE,plus,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,378,9.45
+ampC_C-11T,Escherichia cephalosporin resistant ampC promoter,AMR,core,POINTN,4,0.1
+ampC_C-42T,Escherichia cephalosporin resistant ampC promoter,AMR,core,POINTN,14,0.35000000000000003
+ampC_Kaer-1,extended-spectrum class C beta-lactamase AmpC-Kaer-1,AMR,core,ALLELEX,1,0.025
+ampC_T-14TGT,Escherichia cephalosporin resistant ampC promoter,AMR,core,POINTN,1,0.025
+ampC_T-32A,Escherichia cephalosporin resistant ampC promoter,AMR,core,POINTN,17,0.42500000000000004
+ant(2'')-Ia,aminoglycoside nucleotidyltransferase ANT(2'')-Ia,AMR,core,BLASTX; EXACTX,34,0.8500000000000001
+ant(9)-Ia,aminoglycoside nucleotidyltransferase ANT(9)-Ia,AMR,core,BLASTX; PARTIAL_CONTIG_ENDX,2,0.05
+aph(3'')-Ib,aminoglycoside O-phosphotransferase APH(3'')-Ib,AMR,core,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,1315,32.875
+aph(3')-IIa,aminoglycoside O-phosphotransferase APH(3')-IIa,AMR,core,BLASTX; EXACTX; PARTIAL_CONTIG_ENDX,52,1.3
+aph(3')-Ia,aminoglycoside O-phosphotransferase APH(3')-Ia,AMR,core,BLASTX; EXACTX; PARTIAL_CONTIG_ENDX,293,7.324999999999999
+aph(3')-VI,APH(3')-VI family aminoglycoside O-phosphotransferase,AMR,core,EXACTX,1,0.025
+aph(3')-XV,aminoglycoside O-phosphotransferase APH(3')-XV,AMR,core,EXACTX,1,0.025
+aph(4)-Ia,aminoglycoside O-phosphotransferase APH(4)-Ia,AMR,core,BLASTX; EXACTX; PARTIALX,152,3.8
+aph(6)-Ic,aminoglycoside O-phosphotransferase APH(6)-Ic,AMR,core,BLASTX; EXACTX,4,0.1
+aph(6)-Id,aminoglycoside O-phosphotransferase APH(6)-Id,AMR,core,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,1310,32.75
+ariR,biofilm/acid-resistance regulator AriR,STRESS,plus,BLASTX; EXACTX; PARTIALX; PARTIAL_CONTIG_ENDX,3831,95.775
+armA,16S rRNA (guanine(1405)-N(7))-methyltransferase ArmA,AMR,core,EXACTX,12,0.3
+arr,NAD(+)--rifampin ADP-ribosyltransferase,AMR,core,EXACTX; PARTIALX; PARTIAL_CONTIG_ENDX,21,0.525
+arr-2,NAD(+)--rifampin ADP-ribosyltransferase Arr-2,AMR,core,ALLELEX,74,1.8499999999999999
+arr-3,NAD(+)--rifampin ADP-ribosyltransferase Arr-3,AMR,core,BLASTX; EXACTX,26,0.65
+arsA,arsenite efflux transporter ATPase subunit ArsA,STRESS,plus,BLASTX,67,1.675
+arsC,thioredoxin-dependent arsenate reductase,STRESS,plus,PARTIAL_CONTIG_ENDX,1,0.025
+arsD,arsenite efflux transporter metallochaperone ArsD,STRESS,plus,BLASTX; INTERNAL_STOP,333,8.325000000000001
+arsR,As(III)-sensing metalloregulatory transcriptional repressor ArsR,STRESS,plus,BLASTX; EXACTX,64,1.6
+astA,heat-stable enterotoxin EAST1,VIRULENCE,plus,BLASTX; EXACTX; INTERNAL_STOP; PARTIAL_CONTIG_ENDX,294,7.35
+bfpA,type IV pilus major subunit protein BfpA,VIRULENCE,plus,BLASTX; EXACTX; PARTIAL_CONTIG_ENDX,216,5.4
+blaCARB-2,PSE family carbenicillin-hydrolyzing class A beta-lactamase CARB-2,AMR,core,ALLELEX,7,0.17500000000000002
+blaCMY,CMY-2 family class C beta-lactamase,AMR,core,BLASTX; PARTIALX; PARTIAL_CONTIG_ENDX,6,0.15
+blaCMY-111,extended-spectrum class C beta-lactamase CMY-111,AMR,core,ALLELEX,1,0.025
+blaCMY-145,class C beta-lactamase CMY-145,AMR,core,ALLELEX,6,0.15
+blaCMY-2,extended-spectrum class C beta-lactamase CMY-2,AMR,core,ALLELEX,106,2.65
+blaCMY-4,extended-spectrum class C beta-lactamase CMY-4,AMR,core,ALLELEX,4,0.1
+blaCMY-42,extended-spectrum class C beta-lactamase CMY-42,AMR,core,ALLELEX,21,0.525
+blaCMY-6,extended-spectrum class C beta-lactamase CMY-6,AMR,core,ALLELEX,3,0.075
+blaCMY-82,class C beta-lactamase CMY-82,AMR,core,ALLELEX,1,0.025
+blaCTX-M,CTX-M family extended-spectrum class A beta-lactamase,AMR,core,BLASTX; PARTIALX; PARTIAL_CONTIG_ENDX,15,0.375
+blaCTX-M-1,extended-spectrum class A beta-lactamase CTX-M-1,AMR,core,ALLELEX,21,0.525
+blaCTX-M-104,extended-spectrum class A beta-lactamase CTX-M-104,AMR,core,ALLELEX,1,0.025
+blaCTX-M-123,extended-spectrum class A beta-lactamase CTX-M-123,AMR,core,ALLELEX,7,0.17500000000000002
+blaCTX-M-127,extended-spectrum class A beta-lactamase CTX-M-127,AMR,core,ALLELEX,1,0.025
+blaCTX-M-132,extended-spectrum class A beta-lactamase CTX-M-132,AMR,core,ALLELEX,1,0.025
+blaCTX-M-14,extended-spectrum class A beta-lactamase CTX-M-14,AMR,core,ALLELEX,89,2.225
+blaCTX-M-15,extended-spectrum class A beta-lactamase CTX-M-15,AMR,core,ALLELEX,389,9.725
+blaCTX-M-169,extended-spectrum class A beta-lactamase CTX-M-169,AMR,core,ALLELEX,1,0.025
+blaCTX-M-19,extended-spectrum class A beta-lactamase CTX-M-19,AMR,core,ALLELEX,1,0.025
+blaCTX-M-191,extended-spectrum class A beta-lactamase CTX-M-191,AMR,core,ALLELEX,1,0.025
+blaCTX-M-192,extended-spectrum class A beta-lactamase CTX-M-192,AMR,core,ALLELEX,1,0.025
+blaCTX-M-2,extended-spectrum class A beta-lactamase CTX-M-2,AMR,core,ALLELEX,2,0.05
+blaCTX-M-24,extended-spectrum class A beta-lactamase CTX-M-24,AMR,core,ALLELEX,3,0.075
+blaCTX-M-27,extended-spectrum class A beta-lactamase CTX-M-27,AMR,core,ALLELEX,62,1.55
+blaCTX-M-3,extended-spectrum class A beta-lactamase CTX-M-3,AMR,core,ALLELEX,3,0.075
+blaCTX-M-55,extended-spectrum class A beta-lactamase CTX-M-55,AMR,core,ALLELEX,136,3.4000000000000004
+blaCTX-M-64,extended-spectrum class A beta-lactamase CTX-M-64,AMR,core,ALLELEX,14,0.35000000000000003
+blaCTX-M-65,extended-spectrum class A beta-lactamase CTX-M-65,AMR,core,ALLELEX,57,1.425
+blaCTX-M-8,extended-spectrum class A beta-lactamase CTX-M-8,AMR,core,ALLELEX,1,0.025
+blaDHA-1,extended-spectrum class C beta-lactamase DHA-1,AMR,core,ALLELEX,2,0.05
+blaEC,BlaEC family class C beta-lactamase,AMR,plus,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX,3399,84.975
+blaEC-5,cephalosporin-hydrolyzing class C beta-lactamase EC-5,AMR,plus,ALLELEX,598,14.95
+blaKPC-2,carbapenem-hydrolyzing class A beta-lactamase KPC-2,AMR,core,ALLELEX,7,0.17500000000000002
+blaKPC-3,carbapenem-hydrolyzing class A beta-lactamase KPC-3,AMR,core,ALLELEX,6,0.15
+blaLAP-2,class A beta-lactamase LAP-2,AMR,core,ALLELEX,4,0.1
+blaNDM-1,subclass B1 metallo-beta-lactamase NDM-1,AMR,core,ALLELEX,5,0.125
+blaNDM-13,subclass B1 metallo-beta-lactamase NDM-13,AMR,core,ALLELEX,1,0.025
+blaNDM-4,subclass B1 metallo-beta-lactamase NDM-4,AMR,core,ALLELEX,4,0.1
+blaNDM-5,subclass B1 metallo-beta-lactamase NDM-5,AMR,core,ALLELEX,44,1.0999999999999999
+blaNDM-6,subclass B1 metallo-beta-lactamase NDM-6,AMR,core,ALLELEX,1,0.025
+blaNDM-7,subclass B1 metallo-beta-lactamase NDM-7,AMR,core,ALLELEX,3,0.075
+blaNDM-9,taniborbactam-resistant subclass B1 metallo-beta-lactamase NDM-9,AMR,core,ALLELEX,2,0.05
+blaOXA,OXA-1 family class D beta-lactamase,AMR,core,BLASTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,18,0.44999999999999996
+blaOXA-1,oxacillin-hydrolyzing class D beta-lactamase OXA-1,AMR,core,ALLELEX,301,7.5249999999999995
+blaOXA-10,oxacillin-hydrolyzing class D beta-lactamase OXA-10,AMR,core,ALLELEX,50,1.25
+blaOXA-181,OXA-48 family carbapenem-hydrolyzing class D beta-lactamase OXA-181,AMR,core,ALLELEX,6,0.15
+blaOXA-2,oxacillin-hydrolyzing class D beta-lactamase OXA-2,AMR,core,ALLELEX,5,0.125
+blaOXA-4,OXA-1 family oxacillin-hydrolyzing class D beta-lactamase OXA-4,AMR,core,ALLELEX,1,0.025
+blaOXA-9,oxacillin-hydrolyzing class D beta-lactamase OXA-9,AMR,core,ALLELEX,9,0.22499999999999998
+blaSFO-1,extended-spectrum class A beta-lactamase SFO-1,AMR,core,ALLELEX,5,0.125
+blaSHV,SHV family class A beta-lactamase,AMR,core,BLASTX; PARTIAL_CONTIG_ENDX,3,0.075
+blaSHV-1,broad-spectrum class A beta-lactamase SHV-1,AMR,core,ALLELEX,50,1.25
+blaSHV-12,extended-spectrum class A beta-lactamase SHV-12,AMR,core,ALLELEX,22,0.5499999999999999
+blaSHV-2,extended-spectrum class A beta-lactamase SHV-2,AMR,core,ALLELEX,3,0.075
+blaTEM,TEM family class A beta-lactamase,AMR,core,BLASTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,131,3.2750000000000004
+blaTEM-1,broad-spectrum class A beta-lactamase TEM-1,AMR,core,ALLELEX,1471,36.775000000000006
+blaTEM-12,extended-spectrum class A beta-lactamase TEM-12,AMR,core,ALLELEX,4,0.1
+blaTEM-135,broad-spectrum class A beta-lactamase TEM-135,AMR,core,ALLELEX,7,0.17500000000000002
+blaTEM-176,class A beta-lactamase TEM-176,AMR,core,ALLELEX,3,0.075
+blaTEM-19,extended-spectrum class A beta-lactamase TEM-19,AMR,core,ALLELEX,1,0.025
+blaTEM-190,class A beta-lactamase TEM-190,AMR,core,ALLELEX,2,0.05
+blaTEM-20,extended-spectrum class A beta-lactamase TEM-20,AMR,core,ALLELEX,1,0.025
+blaTEM-215,class A beta-lactamase TEM-215,AMR,core,ALLELEX,4,0.1
+blaTEM-30,inhibitor-resistant broad-spectrum class A beta-lactamase TEM-30,AMR,core,ALLELEX,11,0.27499999999999997
+blaTEM-31,inhibitor-resistant broad-spectrum class A beta-lactamase TEM-31,AMR,core,ALLELEX,1,0.025
+blaTEM-32,inhibitor-resistant broad-spectrum class A beta-lactamase TEM-32,AMR,core,ALLELEX,2,0.05
+blaTEM-33,inhibitor-resistant broad-spectrum class A beta-lactamase TEM-33,AMR,core,ALLELEX,5,0.125
+blaTEM-34,inhibitor-resistant broad-spectrum class A beta-lactamase TEM-34,AMR,core,ALLELEX,3,0.075
+blaTEM-35,inhibitor-resistant broad-spectrum class A beta-lactamase TEM-35,AMR,core,ALLELEX,4,0.1
+blaTEM-39,inhibitor-resistant broad-spectrum class A beta-lactamase TEM-39,AMR,core,ALLELEX,5,0.125
+blaTEM-40,inhibitor-resistant broad-spectrum class A beta-lactamase TEM-40,AMR,core,ALLELEX,3,0.075
+blaTEM-52,extended-spectrum class A beta-lactamase TEM-52,AMR,core,ALLELEX,3,0.075
+blaTEM-57,broad-spectrum class A beta-lactamase TEM-57,AMR,core,ALLELEX,1,0.025
+blaTEM-70,class A beta-lactamase TEM-70,AMR,core,ALLELEX,1,0.025
+blaTEM-79,inhibitor-resistant broad-spectrum class A beta-lactamase TEM-79,AMR,core,ALLELEX,3,0.075
+blaTEM-84,inhibitor-resistant broad-spectrum class A beta-lactamase TEM-84,AMR,core,ALLELEX,1,0.025
+blaTEM-9,extended-spectrum class A beta-lactamase TEM-9,AMR,core,ALLELEX,1,0.025
+blaTEMp_C141G,Escherichia amoxicillin-clavulanic acid/piperacillin-tazobactam/ticarcillin-clavulanic acid resistant blaTEM promoter,AMR,core,POINTN,2,0.05
+blaTEMp_C32T,Escherichia amoxicillin-clavulanic acid/piperacillin-tazobactam/ticarcillin-clavulanic acid resistant blaTEM promoter,AMR,core,POINTN,72,1.7999999999999998
+blaTEMp_G162T,Escherichia amoxicillin-clavulanic acid/piperacillin-tazobactam/ticarcillin-clavulanic acid resistant blaTEM promoter,AMR,core,POINTN,17,0.42500000000000004
+blaVEB-5,extended-spectrum class A beta-lactamase VEB-5,AMR,core,ALLELEX,1,0.025
+ble,bleomycin binding protein Ble-MBL,AMR,core,EXACTX; PARTIALX; PARTIAL_CONTIG_ENDX,108,2.7
+bleO,bleomycin binding protein,AMR,core,BLASTX; PARTIAL_CONTIG_ENDX,54,1.35
+bmaE,M agglutinin-type afimbrial adhesin BmaE/AfaE-8,VIRULENCE,plus,BLASTX; EXACTX,65,1.625
+capU,putative hexosyltransferase CapU,VIRULENCE,plus,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,263,6.575
+catA,type A chloramphenicol O-acetyltransferase,AMR,core,BLASTX,1,0.025
+catA1,type A-1 chloramphenicol O-acetyltransferase,AMR,core,BLASTX; EXACTX; PARTIALX; PARTIAL_CONTIG_ENDX,260,6.5
+catA2,type A-2 chloramphenicol O-acetyltransferase CatII,AMR,core,BLASTX; EXACTX,21,0.525
+catA3,type A-3 chloramphenicol O-acetyltransferase CatIII,AMR,core,EXACTX,1,0.025
+catB,type B chloramphenicol O-acetyltransferase,AMR,core,BLASTX; EXACTX,3,0.075
+catB3,type B-3 chloramphenicol O-acetyltransferase CatB3,AMR,core,EXACTX; PARTIALX; PARTIAL_CONTIG_ENDX,281,7.025
+cdtB,cytolethal distending toxin type IV nuclease subunit CdtB,VIRULENCE,plus,BLASTX; EXACTX; PARTIAL_CONTIG_ENDX,208,5.2
+cif,type III secretion system effector Cif,VIRULENCE,plus,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,79,1.975
+cirA_A327_Y595del,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_A398PfsTer3,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_A415LfsTer5,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_A49PfsTer18,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,2,0.05
+cirA_A631RfsTer12,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_D121GfsTer13,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,5,0.125
+cirA_D236IfsTer8,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_D258RfsTer5,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,7,0.17500000000000002
+cirA_D265TfsTer27,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_D385GfsTer7,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_D46MfsTer21,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,5,0.125
+cirA_E176Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_E211KfsTer2,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_E211Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_E297Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_E300Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_E388Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,3,0.075
+cirA_E450AfsTer23,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,2,0.05
+cirA_E450AfsTer30,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,22,0.5499999999999999
+cirA_E453Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_E456SfsTer19,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_E472Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_E57KfsTer10,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_E73Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_G138CfsTer12,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_G166VfsTer28,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,2,0.05
+cirA_G166YfsTer15,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,2,0.05
+cirA_G181RfsTer11,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_G181VfsTer13,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,4,0.1
+cirA_G192Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_G231Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_G352EfsTer26,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,9,0.22499999999999998
+cirA_G88AfsTer1,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,2,0.05
+cirA_H117TfsTer5,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_H393RfsTer7,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_I160SfsTer34,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,6,0.15
+cirA_I195TfsTer4,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_I229RfsTer65,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_I229YfsTer1,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,3,0.075
+cirA_I91GfsTer11,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_K212TerfsTer0,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_L12CfsTer12,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,2,0.05
+cirA_L267WfsTer25,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_L323Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_L343NfsTer5,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,4,0.1
+cirA_L400AfsTer6,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_L568HfsTer2,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_M33HfsTer30,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,3,0.075
+cirA_M33TerfsTer0,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_N303TfsTer7,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_N306QfsTer23,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_N348EfsTer26,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_N548QfsTer4,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_N66IfsTer1,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,2,0.05
+cirA_P139RfsTer13,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,2,0.05
+cirA_P227RfsTer65,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_P304LfsTer6,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_Q175Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_Q216Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,2,0.05
+cirA_Q247Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_Q260Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_Q361Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,2,0.05
+cirA_Q425PfsTer1,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_Q425Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_Q42Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,2,0.05
+cirA_Q501Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_Q56Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,79,1.975
+cirA_Q598Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,9,0.22499999999999998
+cirA_Q60Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_Q65Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,2,0.05
+cirA_R284AfsTer13,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,4,0.1
+cirA_R284VfsTer8,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_R479VfsTer3,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_R555LfsTer68,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_R61Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,7,0.17500000000000002
+cirA_R86LfsTer14,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_R86S,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_S142CfsTer10,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,2,0.05
+cirA_S15PfsTer9,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_S18LfsTer6,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_S278RfsTer3,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_S38LfsTer29,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_S432RfsTer15,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,3,0.075
+cirA_S519TerfsTer0,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,2,0.05
+cirA_S52RfsTer32,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_S90YfsTer15,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,14,0.35000000000000003
+cirA_T190PfsTer4,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,2,0.05
+cirA_T221PfsTer71,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_T380DfsTer12,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_T405PfsTer3,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,2,0.05
+cirA_T416RfsTer31,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,4,0.1
+cirA_T550YfsTer6,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_V103CfsTer3,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_V198GfsTer3,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_V239RfsTer47,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,14,0.35000000000000003
+cirA_V279PfsTer14,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_V40AfsTer6,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_V471GfsTer1,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,2,0.05
+cirA_V74CfsTer5,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,3,0.075
+cirA_W124Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_W164Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,14,0.35000000000000003
+cirA_W21CfsTer3,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_W21Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,2,0.05
+cirA_W243Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,19,0.475
+cirA_W285Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_W338Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,2,0.05
+cirA_W370Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,2,0.05
+cirA_W394Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_W430Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_W455Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,6,0.15
+cirA_Y184Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_Y255Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_Y362Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_Y390LfsTer11,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_Y390Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,5,0.125
+cirA_Y399TfsTer9,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_Y460LfsTer4,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+cirA_Y648Ter,Escherichia cefiderocol resistant CirA,AMR,core,POINTX,1,0.025
+clbB,colibactin hybrid non-ribosomal peptide synthetase/type I polyketide synthase ClbB,VIRULENCE,plus,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,1048,26.200000000000003
+clbN,colibactin non-ribosomal peptide synthetase ClbN,VIRULENCE,plus,BLASTX; EXACTX; PARTIALX,1049,26.224999999999998
+clpK,heat shock survival AAA family ATPase ClpK,STRESS,plus,BLASTX; EXACTX; PARTIALX; PARTIAL_CONTIG_ENDX,113,2.825
+cmlA,CmlA family chloramphenicol efflux MFS transporter,AMR,core,BLASTX,4,0.1
+cmlA1,chloramphenicol efflux MFS transporter CmlA1,AMR,core,BLASTX; EXACTX; PARTIAL_CONTIG_ENDX,136,3.4000000000000004
+cmlA5,chloramphenicol efflux MFS transporter CmlA5,AMR,core,EXACTX; PARTIALX; PARTIAL_CONTIG_ENDX,52,1.3
+cmlA6,chloramphenicol efflux MFS transporter CmlA6,AMR,core,ALLELEX,8,0.2
+cnf1,cytotoxic necrotizing factor CNF1,VIRULENCE,plus,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,676,16.900000000000002
+cnf2,cytotoxic necrotizing factor CNF2,VIRULENCE,plus,BLASTX; EXACTX,8,0.2
+cnf3,cytotoxic necrotizing factor CNF3,VIRULENCE,plus,EXACTX,1,0.025
+cotA,CS2 fimbrial major subunit CotA,VIRULENCE,plus,BLASTX,1,0.025
+cvaB,colicin V export peptidase/ABC transporter CvaB,VIRULENCE,plus,BLASTX; EXACTX; PARTIALX; PARTIAL_CONTIG_ENDX,508,12.7
+cvaC,colicin V,VIRULENCE,plus,BLASTX; EXACTX; PARTIALX; PARTIAL_CONTIG_ENDX,609,15.225
+cyaA_S352T,Escherichia fosmidomycin resistant CyaA,AMR,core,POINTX,707,17.675
+dfrA1,trimethoprim-resistant dihydrofolate reductase DfrA1,AMR,core,EXACTX; PARTIALX; PARTIAL_CONTIG_ENDX,279,6.9750000000000005
+dfrA10,trimethoprim-resistant dihydrofolate reductase DfrA10,AMR,core,EXACTX,2,0.05
+dfrA12,trimethoprim-resistant dihydrofolate reductase DfrA12,AMR,core,BLASTX; EXACTX,232,5.800000000000001
+dfrA14,trimethoprim-resistant dihydrofolate reductase DfrA14,AMR,core,BLASTX; EXACTX,308,7.7
+dfrA15,trimethoprim-resistant dihydrofolate reductase DfrA15,AMR,core,EXACTX,5,0.125
+dfrA16,trimethoprim-resistant dihydrofolate reductase DfrA16,AMR,core,EXACTX,2,0.05
+dfrA17,trimethoprim-resistant dihydrofolate reductase DfrA17,AMR,core,BLASTX; EXACTX; PARTIALX; PARTIAL_CONTIG_ENDX,668,16.7
+dfrA19,trimethoprim-resistant dihydrofolate reductase DfrA19,AMR,core,EXACTX,4,0.1
+dfrA21,trimethoprim-resistant dihydrofolate reductase DfrA21,AMR,core,BLASTX,2,0.05
+dfrA25,trimethoprim-resistant dihydrofolate reductase DfrA25,AMR,core,EXACTX,3,0.075
+dfrA27,trimethoprim-resistant dihydrofolate reductase DfrA27,AMR,core,BLASTX; EXACTX,5,0.125
+dfrA29,trimethoprim-resistant dihydrofolate reductase DfrA29,AMR,core,EXACTX; PARTIALX,4,0.1
+dfrA36,trimethoprim-resistant dihydrofolate reductase DfrA36,AMR,core,EXACTX,25,0.625
+dfrA4,trimethoprim-resistant dihydrofolate reductase DfrA4,AMR,core,BLASTX; EXACTX,2,0.05
+dfrA5,trimethoprim-resistant dihydrofolate reductase DfrA5,AMR,core,BLASTX; EXACTX,122,3.05
+dfrA7,trimethoprim-resistant dihydrofolate reductase DfrA7,AMR,core,BLASTX; EXACTX,70,1.7500000000000002
+dfrA8,trimethoprim-resistant dihydrofolate reductase DfrA8,AMR,core,EXACTX; PARTIAL_CONTIG_ENDX,30,0.75
+dfrB1,trimethoprim-resistant dihydrofolate reductase DfrB1,AMR,core,EXACTX,1,0.025
+dfrB4,trimethoprim-resistant dihydrofolate reductase DfrB4,AMR,core,EXACTX,1,0.025
+eae,intimin type epsilon,VIRULENCE,plus,BLASTX; EXACTX,154,3.85
+eatA,serine protease autotransporter toxin EatA,VIRULENCE,plus,BLASTX,10,0.25
+efa1,lymphostatin Efa1/LifA,VIRULENCE,plus,BLASTX; EXACTX; PARTIALX; PARTIAL_CONTIG_ENDX,37,0.9249999999999999
+ehxA,enterohemolysin EhxA,VIRULENCE,plus,BLASTX; EXACTX,36,0.8999999999999999
+eilA,HilA family transcriptional regulator EilA,VIRULENCE,plus,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,679,16.975
+emrD,multidrug efflux MFS transporter EmrD,AMR,plus,BLASTX; EXACTX; INTERNAL_STOP,2768,69.19999999999999
+emrE,multidrug efflux SMR transporter EmrE,STRESS,plus,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,3037,75.925
+epeA,serine protease autotransporter EpeA,VIRULENCE,plus,BLASTX; PARTIAL_CONTIG_ENDX,9,0.22499999999999998
+ere(A),EreA family erythromycin esterase,AMR,core,EXACTX; PARTIALX,8,0.2
+ere(B),EreB family erythromycin esterase,AMR,core,EXACTX,1,0.025
+erm(42),23S rRNA (adenine(2058)-N(6))-methyltransferase Erm(42),AMR,core,EXACTX,8,0.2
+erm(B),23S rRNA (adenine(2058)-N(6))-methyltransferase Erm(B),AMR,core,BLASTX; EXACTX; PARTIAL_CONTIG_ENDX,97,2.4250000000000003
+erm(G),23S rRNA (adenine(2058)-N(6))-methyltransferase Erm(G),AMR,core,EXACTX,1,0.025
+erm(T),23S rRNA (adenine(2058)-N(6))-methyltransferase Erm(T),AMR,core,BLASTX,1,0.025
+espA,type III secretion system LEE translocon filament protein EspA,VIRULENCE,plus,BLASTX; EXACTX,157,3.925
+espB,type III secretion system LEE translocon pore-forming subunit EspB,VIRULENCE,plus,BLASTX; EXACTX,149,3.7249999999999996
+espC,serine protease autotransporter toxin EspC,VIRULENCE,plus,BLASTX; EXACTX; PARTIALX,5,0.125
+espF,type III secretion system LEE effector EspF,VIRULENCE,plus,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,115,2.875
+espI,serine protease autotransporter EspI,VIRULENCE,plus,BLASTX; PARTIAL_CONTIG_ENDX,36,0.8999999999999999
+espJ,type III secretion system effector ADP-ribosyltransferase EspJ,VIRULENCE,plus,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,93,2.325
+espK,type III secretion system effector EspK,VIRULENCE,plus,BLASTX; EXACTX; PARTIAL_CONTIG_ENDX,67,1.675
+espP,serine protease autotransporter EspP,VIRULENCE,plus,BLASTX; EXACTX; PARTIALX; PARTIAL_CONTIG_ENDX,13,0.325
+espX1,type III secretion system effector EspX1,VIRULENCE,plus,BLASTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,1795,44.875
+estT,macrolide hydrolase EstT,AMR,core,BLASTX,8,0.2
+estX,macrolide esterase EstX,AMR,core,BLASTX; EXACTX; PARTIALX,14,0.35000000000000003
+estX-3,macrolide esterase EstX-3,AMR,core,ALLELEX,110,2.75
+estX/sat2,bifunctional putative esterase EstX/streptothricin N-acetyltransferase Sat1,AMR,core,BLASTX; INTERNAL_STOP,8,0.2
+etpD,variant type II secretion system secretin EtpD,VIRULENCE,plus,BLASTX; EXACTX,24,0.6
+f17a,F17A fimbrial adhesin,VIRULENCE,plus,BLASTX; EXACTX,42,1.05
+f17g,F17G fimbrial adhesin,VIRULENCE,plus,BLASTX; EXACTX,43,1.075
+fabI_F203L,Escherichia isoniazid/triclosan resistant FabI,AMR,core,POINTX,1,0.025
+fabI_G93S,Escherichia isoniazid/triclosan resistant FabI,AMR,core,POINTX,1,0.025
+fdeC,inverse autotransporter adhesin FdeC,VIRULENCE,plus,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,3754,93.85
+fieF,CDF family cation-efflux transporter FieF,STRESS,plus,BLASTX,1,0.025
+floR,chloramphenicol/florfenicol efflux MFS transporter FloR,AMR,core,BLASTX; EXACTX; PARTIAL_CONTIG_ENDX,346,8.649999999999999
+floR2,chloramphenicol/florfenicol efflux MFS transporter FloR2,AMR,core,BLASTX,1,0.025
+focG,F1C fimbria minor subunit FocG,VIRULENCE,plus,BLASTX; PARTIAL_CONTIG_ENDX,404,10.100000000000001
+folP_P64S,Escherichia sulfonamide resistant FolP,AMR,core,POINTX,6,0.15
+fosA,FosA5 family fosfomycin resistance glutathione transferase,AMR,core,BLASTX; EXACTX; INTERNAL_STOP,6,0.15
+fosA3,fosfomycin resistance glutathione transferase FosA3,AMR,core,ALLELEX,78,1.95
+fosA4,fosfomycin resistance glutathione transferase FosA4,AMR,core,ALLELEX,8,0.2
+fosA7,FosA7 family fosfomycin resistance glutathione transferase,AMR,core,BLASTX,1,0.025
+fosA7.5,fosfomycin resistance glutathione transferase FosA7.5,AMR,core,ALLELEX,19,0.475
+ftsI_G363S,Escherichia ceftibuten/ceftibuten-avibactam resistant FtsI,AMR,core,POINTX,1,0.025
+ftsI_I336IKYRI,Escherichia aztreonam/cefiderocol/cephalosporin resistant FtsI,AMR,core,POINTX,17,0.42500000000000004
+ftsI_N337NYRIN,Escherichia aztreonam/cefiderocol/cephalosporin resistant FtsI,AMR,core,POINTX,49,1.225
+gyrA_D87G,Escherichia quinolone/triclosan resistant GyrA,AMR,core,POINTX,14,0.35000000000000003
+gyrA_D87H,Escherichia quinolone/triclosan resistant GyrA,AMR,core,POINTX,7,0.17500000000000002
+gyrA_D87N,Escherichia quinolone resistant GyrA,AMR,core,POINTX,1061,26.525
+gyrA_D87Y,Escherichia quinolone resistant GyrA,AMR,core,POINTX,39,0.975
+gyrA_G81D,Escherichia quinolone resistant GyrA,AMR,core,POINTX,4,0.1
+gyrA_S83A,Escherichia quinolone resistant GyrA,AMR,core,POINTX,17,0.42500000000000004
+gyrA_S83L,Escherichia quinolone resistant GyrA,AMR,core,POINTX,1345,33.625
+gyrA_S83V,Escherichia quinolone resistant GyrA,AMR,core,POINTX,3,0.075
+hdeD-GI,heat resistance membrane protein HdeD-GI,STRESS,plus,BLASTX; EXACTX; PARTIAL_CONTIG_ENDX,107,2.675
+hlyA-alpha,RTX toxin hemolysin HlyA,VIRULENCE,plus,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,795,19.875
+hlyE,hemolysin HlyE,VIRULENCE,plus,INTERNAL_STOP,11,0.27499999999999997
+hsp20,small heat shock protein sHSP20,STRESS,plus,BLASTX; EXACTX; PARTIALX; PARTIAL_CONTIG_ENDX,110,2.75
+ibeA,putative intracellular survival FAD-dependent oxidoreductase IbeA,VIRULENCE,plus,BLASTX; PARTIALX,408,10.2
+iha,bifunctional siderophore receptor/adhesin Iha,VIRULENCE,plus,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,1519,37.974999999999994
+ireA,TonB-dependent siderophore receptor IreA,VIRULENCE,plus,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,672,16.8
+iroB,salmochelin biosynthesis C-glycosyltransferase IroB,VIRULENCE,plus,BLASTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,1482,37.05
+iroC,salmochelin/enterobactin export ABC transporter IroC,VIRULENCE,plus,BLASTX; EXACTX; PARTIALX; PARTIAL_CONTIG_ENDX,1484,37.1
+iroD,catecholate siderophore esterase IroD,VIRULENCE,plus,BLASTX; EXACTX; PARTIALX; PARTIAL_CONTIG_ENDX,1544,38.6
+iroE,catecholate siderophore esterase IroE,VIRULENCE,plus,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,1554,38.85
+iroN,siderophore salmochelin receptor IroN,VIRULENCE,plus,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,1485,37.125
+iss,increased serum survival lipoprotein Iss,VIRULENCE,plus,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,2816,70.39999999999999
+iucA,aerobactin synthase IucA,VIRULENCE,plus,BLASTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,2155,53.87499999999999
+iucB,N(6)-hydroxylysine O-acetyltransferase IucB,VIRULENCE,plus,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,2153,53.825
+iucC,NIS family aerobactin synthetase IucC,VIRULENCE,plus,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,2150,53.75
+iucD,NADPH-dependent L-lysine N(6)-monooxygenase IucD,VIRULENCE,plus,BLASTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,2157,53.925
+iutA,ferric aerobactin receptor IutA,VIRULENCE,plus,BLASTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,2169,54.225
+katP,catalase/peroxidase KatP,VIRULENCE,plus,BLASTX; EXACTX,19,0.475
+kdeA,multidrug efflux MFS transporter KdeA,AMR,plus,BLASTX,1,0.025
+kefB-GI,heat resistance system K+/H+ antiporter KefB-GI,STRESS,plus,BLASTX; EXACTX; INTERNAL_STOP; PARTIAL_CONTIG_ENDX,114,2.85
+lnu(F),lincosamide nucleotidyltransferase Lnu(F),AMR,core,BLASTX; EXACTX,105,2.625
+lnu(G),lincosamide nucleotidyltransferase Lnu(G),AMR,core,EXACTX,11,0.27499999999999997
+lpfA,long polar fimbria major subunit LpfA,VIRULENCE,plus,BLASTX; EXACTX; PARTIALX,389,9.725
+lpfA-O113,long polar fimbria major subunit LpfA-O113,VIRULENCE,plus,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,1323,33.074999999999996
+lpfA1,long polar fimbria major subunit LpfA1,VIRULENCE,plus,BLASTX; EXACTX,61,1.525
+lpfA2,long polar fimbria major subunit LpfA2,VIRULENCE,plus,BLASTX; EXACTX,36,0.8999999999999999
+ltcA,heat-labile enterotoxin LT subunit A,VIRULENCE,plus,EXACTX,1,0.025
+marR_A70GfsTer11,Escherichia ampicillin/chloramphenicol/quinolone/rifampin/tetracycline resistant MarR,AMR,core,POINTX,1,0.025
+marR_E85GfsTer11,Escherichia ampicillin/chloramphenicol/quinolone/rifampin/tetracycline resistant MarR,AMR,core,POINTX,1,0.025
+marR_L71PfsTer27,Escherichia ampicillin/chloramphenicol/quinolone/rifampin/tetracycline resistant MarR,AMR,core,POINTX,2,0.05
+marR_N22RfsTer4,Escherichia ampicillin/chloramphenicol/quinolone/rifampin/tetracycline resistant MarR,AMR,core,POINTX,1,0.025
+marR_N30KfsTer30,Escherichia ampicillin/chloramphenicol/quinolone/rifampin/tetracycline resistant MarR,AMR,core,POINTX,1,0.025
+marR_Q117Ter,Escherichia ampicillin/chloramphenicol/quinolone/rifampin/tetracycline resistant MarR,AMR,core,POINTX,1,0.025
+marR_Q42Ter,Escherichia ampicillin/chloramphenicol/quinolone/rifampin/tetracycline resistant MarR,AMR,core,POINTX,1,0.025
+marR_R73VfsTer25,Escherichia ampicillin/chloramphenicol/quinolone/rifampin/tetracycline resistant MarR,AMR,core,POINTX,1,0.025
+marR_S3N,Escherichia ampicillin/chloramphenicol/quinolone/rifampin/tetracycline resistant MarR,AMR,core,POINTX,651,16.275000000000002
+marR_V84WfsTer14,Escherichia ampicillin/chloramphenicol/quinolone/rifampin/tetracycline resistant MarR,AMR,core,POINTX,1,0.025
+mchB,microcin H47,VIRULENCE,plus,BLASTX; EXACTX; PARTIAL_CONTIG_ENDX,666,16.650000000000002
+mchF,microcin H47 export transporter peptidase/ATP-binding subunit MchF,VIRULENCE,plus,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,765,19.125
+mcr-1,MCR-1 family phosphoethanolamine--lipid A transferase,AMR,core,BLASTX,1,0.025
+mcr-1.1,phosphoethanolamine--lipid A transferase MCR-1.1,AMR,core,ALLELEX,154,3.85
+mcr-1.2,phosphoethanolamine--lipid A transferase MCR-1.2,AMR,core,ALLELEX,6,0.15
+mcr-1.26,phosphoethanolamine--lipid A transferase MCR-1.26,AMR,core,ALLELEX,1,0.025
+mcr-3.2,phosphoethanolamine--lipid A transferase MCR-3.2,AMR,core,ALLELEX,2,0.05
+mcr-3.4,phosphoethanolamine--lipid A transferase MCR-3.4,AMR,core,ALLELEX,1,0.025
+mcr-3.5,phosphoethanolamine--lipid A transferase MCR-3.5,AMR,core,ALLELEX,1,0.025
+mcr-4.6,phosphoethanolamine--lipid A transferase MCR-4.6,AMR,core,ALLELEX,1,0.025
+mcr-9.2,phosphoethanolamine--lipid A transferase MCR-9.2,AMR,plus,ALLELEX,5,0.125
+mdtM,multidrug efflux MFS transporter MdtM,AMR,plus,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX,2633,65.825
+mef(B),macrolide efflux MFS transporter Mef(B),AMR,core,BLASTX; EXACTX; PARTIALX,20,0.5
+mef(C),macrolide efflux MFS transporter Mef(C),AMR,core,BLASTX,1,0.025
+merA,mercury(II) reductase,STRESS,plus,BLASTX; PARTIALX; PARTIAL_CONTIG_ENDX,48,1.2
+merB,organomercurial lyase MerB,STRESS,plus,BLASTX; EXACTX,22,0.5499999999999999
+merC,organomercurial transporter MerC,STRESS,plus,BLASTX; EXACTX,653,16.325
+merD,mercury resistance co-regulator MerD,STRESS,plus,BLASTX; EXACTX; PARTIAL_CONTIG_ENDX,57,1.425
+merE,broad-spectrum mercury transporter MerE,STRESS,plus,BLASTX; EXACTX; PARTIAL_CONTIG_ENDX,55,1.375
+merF,mercury resistance system transport protein MerF,STRESS,plus,EXACTX,1,0.025
+merP,mercury resistance system periplasmic binding protein MerP,STRESS,plus,BLASTX; EXACTX,664,16.6
+merR,mercury resistance transcriptional regulator MerR,STRESS,plus,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,828,20.7
+merT,mercuric transport protein MerT,STRESS,plus,BLASTX; EXACTX; PARTIAL_CONTIG_ENDX,712,17.8
+mltE,transglycosylase SLT domain-containing protein MltE,VIRULENCE,plus,PARTIAL_CONTIG_ENDX,1,0.025
+mph(A),Mph(A) family macrolide 2'-phosphotransferase,AMR,core,BLASTX; EXACTX; PARTIALX,824,20.599999999999998
+mph(B),Mph(B) family macrolide 2'-phosphotransferase,AMR,core,BLASTX; EXACTX,26,0.65
+mph(E),Mph(E) family macrolide 2'-phosphotransferase,AMR,core,EXACTX,11,0.27499999999999997
+mph(G),Mph(G) family macrolide 2'-phosphotransferase,AMR,core,EXACTX,1,0.025
+mrdA_A488T,Escherichia carbapenem resistant MrdA,AMR,core,POINTX,1,0.025
+mrdA_A530S,Escherichia carbapenem resistant MrdA,AMR,core,POINTX,7,0.17500000000000002
+mrdA_A543T,Escherichia cefepime-zidebactam resistant MrdA,AMR,core,POINTX,2,0.05
+mrdA_A543V,Escherichia carbapenem resistant MrdA,AMR,core,POINTX,7,0.17500000000000002
+mrdA_K572N,Escherichia carbapenem resistant MrdA,AMR,core,POINTX,1,0.025
+mrdA_L378P,Escherichia cefepime-zidebactam resistant MrdA,AMR,core,POINTX,2,0.05
+mrdA_L573Q,Escherichia carbapenem resistant MrdA,AMR,core,POINTX,2,0.05
+mrdA_M574I,Escherichia carbapenem resistant MrdA,AMR,core,POINTX,2,0.05
+mrdA_V217M,Escherichia carbapenem resistant MrdA,AMR,core,POINTX,16,0.4
+mrdA_V522I,Escherichia cefepime-zidebactam resistant MrdA,AMR,core,POINTX,3,0.075
+mrx(A),phosphorylated macrolide efflux MFS transporter Mrx(A),AMR,core,BLASTX; EXACTX; PARTIALX; PARTIAL_CONTIG_ENDX,823,20.575
+msr(E),ABC-F type ribosomal protection protein Msr(E),AMR,core,EXACTX,11,0.27499999999999997
+ncrA,nickel resistance membrane nickel efflux protein NcrA,STRESS,plus,BLASTX; EXACTX,11,0.27499999999999997
+ncrB,nickel-sensing transcriptional repressor NcrB,STRESS,plus,BLASTX; EXACTX,10,0.25
+ncrC,Ni(II)/Co(II) efflux transporter permease subunit NcrC,STRESS,plus,BLASTX; EXACTX,11,0.27499999999999997
+ncrY,nickel resistance OB fold protein NcrY,STRESS,plus,EXACTX,3,0.075
+nfaE,Dr family non-fimbrial adhesin I chaperone NfaE,VIRULENCE,plus,BLASTX,230,5.75
+nfsA_A190RfsTer66,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_A55RfsTer6,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_A81SfsTer31,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_C80SfsTer31,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_C90Ter,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_C9VfsTer52,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_E120Ter,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,2,0.05
+nfsA_E178Ter,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_E223RfsTer54,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_E223Ter,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_E24Ter,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_E28Ter,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_E59Ter,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,2,0.05
+nfsA_E75LfsTer8,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_E75Ter,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,3,0.075
+nfsA_F83LfsTer27,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,2,0.05
+nfsA_G125AfsTer14,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_G126R,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,29,0.7250000000000001
+nfsA_G131D,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,3,0.075
+nfsA_G154E,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,5,0.125
+nfsA_G187DfsTer65,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_G65AfsTer6,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_H11Y,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,14,0.35000000000000003
+nfsA_H148HGTer,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_H148RfsTer20,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_H86LfsTer24,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_H86SfsTer16,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_I228NfsTer49,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,6,0.15
+nfsA_I22FfsTer39,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_I49FfsTer12,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_I89SfsTer16,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_K54Ter,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_K68NfsTer2,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_K68Ter,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_L103_L201del,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_L145Ter,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,7,0.17500000000000002
+nfsA_L155CfsTer101,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_L196LGTer,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_L43CfsTer18,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,3,0.075
+nfsA_L43FfsTer3,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,2,0.05
+nfsA_L43FfsTer4,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,5,0.125
+nfsA_L43Ter,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,2,0.05
+nfsA_L95PfsTer12,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_M110TerfsTer0,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_N114_Q191del,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_N134IfsTer94,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,4,0.1
+nfsA_Q100Ter,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,2,0.05
+nfsA_Q191Ter,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,5,0.125
+nfsA_Q195Ter,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,19,0.475
+nfsA_Q26Ter,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,2,0.05
+nfsA_Q44Ter,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,2,0.05
+nfsA_Q67Ter,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,5,0.125
+nfsA_Q72Ter,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,5,0.125
+nfsA_Q88Ter,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_Q94Ter,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,2,0.05
+nfsA_R133S,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,2,0.05
+nfsA_R15C,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,7,0.17500000000000002
+nfsA_R203C,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,5,0.125
+nfsA_R203VfsTer53,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_R218Ter,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,2,0.05
+nfsA_R35VfsTer26,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_S121Ter,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,3,0.075
+nfsA_S38VfsTer1,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_T202PfsTer54,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_V127YfsTer12,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,9,0.22499999999999998
+nfsA_V176GfsTer8,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_W159Ter,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,13,0.325
+nfsA_W212Ter,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,8,0.2
+nfsA_W212TerfsTer0,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsA_W77Ter,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,5,0.125
+nfsA_Y128PfsTer6,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,2,0.05
+nfsA_Y45Ter,Escherichia nitrofurantoin resistant NfsA,AMR,core,POINTX,1,0.025
+nfsB_A27PfsTer68,Escherichia nitrofurantoin resistant NfsB,AMR,core,POINTX,2,0.05
+nfsB_C85Ter,Escherichia nitrofurantoin resistant NfsB,AMR,core,POINTX,1,0.025
+nfsB_D92AfsTer3,Escherichia nitrofurantoin resistant NfsB,AMR,core,POINTX,1,0.025
+nfsB_E137Ter,Escherichia nitrofurantoin resistant NfsB,AMR,core,POINTX,1,0.025
+nfsB_E175Ter,Escherichia nitrofurantoin resistant NfsB,AMR,core,POINTX,2,0.05
+nfsB_F167LfsTer11,Escherichia nitrofurantoin resistant NfsB,AMR,core,POINTX,16,0.4
+nfsB_F176RfsTer17,Escherichia nitrofurantoin resistant NfsB,AMR,core,POINTX,1,0.025
+nfsB_K119IfsTer11,Escherichia nitrofurantoin resistant NfsB,AMR,core,POINTX,3,0.075
+nfsB_K141NfsTer37,Escherichia nitrofurantoin resistant NfsB,AMR,core,POINTX,1,0.025
+nfsB_K62Ter,Escherichia nitrofurantoin resistant NfsB,AMR,core,POINTX,2,0.05
+nfsB_Q101Ter,Escherichia nitrofurantoin resistant NfsB,AMR,core,POINTX,1,0.025
+nfsB_Q26Ter,Escherichia nitrofurantoin resistant NfsB,AMR,core,POINTX,3,0.075
+nfsB_Q29Ter,Escherichia nitrofurantoin resistant NfsB,AMR,core,POINTX,1,0.025
+nfsB_T88NfsTer12,Escherichia nitrofurantoin resistant NfsB,AMR,core,POINTX,1,0.025
+nfsB_W138Ter,Escherichia nitrofurantoin resistant NfsB,AMR,core,POINTX,1,0.025
+nfsB_W46Ter,Escherichia nitrofurantoin resistant NfsB,AMR,core,POINTX,5,0.125
+nfsB_W94Ter,Escherichia nitrofurantoin resistant NfsB,AMR,core,POINTX,2,0.05
+nfsB_Y183Ter,Escherichia nitrofurantoin resistant NfsB,AMR,core,POINTX,1,0.025
+nleA,type III secretion system effector NleA,VIRULENCE,plus,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,97,2.4250000000000003
+nleB,type III secretion system effector arginine glycosyltransferase NleB,VIRULENCE,plus,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX,73,1.825
+nleB2,type III secretion system effector arginine glycosyltransferase NleB2,VIRULENCE,plus,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX,107,2.675
+nleC,type III secretion system effector zinc metalloprotease NleC,VIRULENCE,plus,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,43,1.075
+ompC_D33AfsTer3,Escherichia carbapenem resistant OmpC,AMR,core,POINTX,1,0.025
+ompC_E64Ter,Escherichia carbapenem resistant OmpC,AMR,core,POINTX,1,0.025
+ompC_K102IfsTer12,Escherichia carbapenem resistant OmpC,AMR,core,POINTX,1,0.025
+ompC_K304TerfsTer0,Escherichia carbapenem resistant OmpC,AMR,core,POINTX,1,0.025
+ompC_N305TfsTer15,Escherichia carbapenem resistant OmpC,AMR,core,POINTX,1,0.025
+ompC_N90IfsTer11,Escherichia carbapenem resistant OmpC,AMR,core,POINTX,1,0.025
+ompC_Q104Ter,Escherichia carbapenem resistant OmpC,AMR,core,POINTX,5,0.125
+ompC_Q171Ter,Escherichia carbapenem resistant OmpC,AMR,core,POINTX,2,0.05
+ompC_Q70Ter,Escherichia carbapenem resistant OmpC,AMR,core,POINTX,2,0.05
+ompC_Q76Ter,Escherichia carbapenem resistant OmpC,AMR,core,POINTX,1,0.025
+ompC_Q82Ter,Escherichia carbapenem resistant OmpC,AMR,core,POINTX,4,0.1
+ompC_R195L,Escherichia carbapenem resistant OmpC,AMR,core,POINTX,3,0.075
+ompC_S270PfsTer50,Escherichia carbapenem resistant OmpC,AMR,core,POINTX,1,0.025
+ompC_T324XfsTer7,Escherichia carbapenem resistant OmpC,AMR,core,POINTX,1,0.025
+ompC_T72RfsTer12,Escherichia carbapenem resistant OmpC,AMR,core,POINTX,1,0.025
+ompC_W124Ter,Escherichia carbapenem resistant OmpC,AMR,core,POINTX,1,0.025
+ompC_W77CfsTer26,Escherichia carbapenem resistant OmpC,AMR,core,POINTX,1,0.025
+ompC_Y254Ter,Escherichia carbapenem resistant OmpC,AMR,core,POINTX,1,0.025
+ompC_Y298Ter,Escherichia carbapenem resistant OmpC,AMR,core,POINTX,1,0.025
+ompF_A108GfsTer2,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,1,0.025
+ompF_A17QfsTer16,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,2,0.05
+ompF_A20QfsTer13,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,1,0.025
+ompF_A233LfsTer7,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,1,0.025
+ompF_A251EfsTer3,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,1,0.025
+ompF_A39KfsTer13,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,1,0.025
+ompF_D34RfsTer1,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,14,0.35000000000000003
+ompF_D96AfsTer77,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,2,0.05
+ompF_E84NfsTer89,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,2,0.05
+ompF_G157RfsTer6,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,1,0.025
+ompF_G41AfsTer7,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,1,0.025
+ompF_I200AfsTer12,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,1,0.025
+ompF_K111NfsTer1,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,1,0.025
+ompF_L221RfsTer19,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,1,0.025
+ompF_L35RfsTer5,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,1,0.025
+ompF_N174insTer18,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,1,0.025
+ompF_N252EfsTer3,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,1,0.025
+ompF_N274TfsTer7,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,1,0.025
+ompF_N328TfsTer20,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,1,0.025
+ompF_N57KfsTer11,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,6,0.15
+ompF_P12SfsTer11,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,6,0.15
+ompF_Q277Ter,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,1,0.025
+ompF_Q284RfsTer22,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,3,0.075
+ompF_Q82Ter,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,1,0.025
+ompF_Q88Ter,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,3,0.075
+ompF_Q98Ter,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,1,0.025
+ompF_S199FfsTer18,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,1,0.025
+ompF_S294RfsTer12,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,1,0.025
+ompF_T144MfsTer29,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,1,0.025
+ompF_T353SfsTer51,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,2,0.05
+ompF_T61DfsTer7,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,1,0.025
+ompF_W83Ter,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,5,0.125
+ompF_W83VfsTer92,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,1,0.025
+ompF_Y112Ter,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,2,0.05
+ompF_Y124Ter,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,1,0.025
+ompF_Y128MfsTer45,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,2,0.05
+ompF_Y253EfsTer3,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,19,0.475
+ompF_Y332TerfsTer0,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,1,0.025
+ompF_Y85LfsTer1,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,1,0.025
+ompF_Y85SfsTer24,Escherichia carbapenem resistant OmpF,AMR,core,POINTX,1,0.025
+oqxA,multidrug efflux RND transporter periplasmic adaptor subunit OqxA,AMR,core,BLASTX; EXACTX,55,1.375
+oqxA2,multidrug efflux RND transporter periplasmic adaptor subunit OqxA2,AMR,core,ALLELEX,4,0.1
+oqxB,multidrug efflux RND transporter permease subunit OqxB,AMR,core,BLASTX; EXACTX; PARTIAL_CONTIG_ENDX,59,1.4749999999999999
+oqxB2,multidrug efflux RND transporter permease subunit OqxB2,AMR,core,ALLELEX,1,0.025
+papA,P fimbria major subunit PapA,VIRULENCE,plus,BLASTX; PARTIALX; PARTIAL_CONTIG_ENDX,1394,34.849999999999994
+papC,P fimbrial usher protein PapC,VIRULENCE,plus,BLASTX; PARTIALX; PARTIAL_CONTIG_ENDX,1395,34.875
+papE,P fimbrial minor subunit PapE,VIRULENCE,plus,BLASTX; EXACTX; PARTIAL_CONTIG_ENDX,572,14.299999999999999
+papF,P fimbrial tip protein PapF,VIRULENCE,plus,BLASTX; EXACTX; PARTIALX; PARTIAL_CONTIG_ENDX,1341,33.525
+papG,P fimbria tip G-adhesin,VIRULENCE,plus,BLASTX; PARTIALX; PARTIAL_CONTIG_ENDX,16,0.4
+papG-I,P fimbria tip G-adhesin PapG-I,VIRULENCE,plus,EXACTX,3,0.075
+papG-II,P fimbria tip G-adhesin PapG-II,VIRULENCE,plus,BLASTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,1024,25.6
+papG-III,P fimbria tip G-adhesin PapG-III,VIRULENCE,plus,BLASTX; EXACTX; PARTIAL_CONTIG_ENDX,381,9.525
+papH,P fimbrial minor subunit PapH,VIRULENCE,plus,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,854,21.349999999999998
+parC_A108T,Escherichia quinolone resistant ParC,AMR,core,POINTX,8,0.2
+parC_A108V,Escherichia quinolone resistant ParC,AMR,core,POINTX,9,0.22499999999999998
+parC_A56T,Escherichia quinolone resistant ParC,AMR,core,POINTX,25,0.625
+parC_E84A,Escherichia quinolone resistant ParC,AMR,core,POINTX,4,0.1
+parC_E84G,Escherichia quinolone resistant ParC,AMR,core,POINTX,37,0.9249999999999999
+parC_E84K,Escherichia quinolone resistant ParC,AMR,core,POINTX,4,0.1
+parC_E84V,Escherichia quinolone resistant ParC,AMR,core,POINTX,353,8.825
+parC_G78D,Escherichia quinolone resistant ParC,AMR,core,POINTX,1,0.025
+parC_S57T,Escherichia quinolone resistant ParC,AMR,core,POINTX,72,1.7999999999999998
+parC_S80I,Escherichia quinolone resistant ParC,AMR,core,POINTX,1108,27.700000000000003
+parC_S80R,Escherichia quinolone resistant ParC,AMR,core,POINTX,23,0.575
+parE_D475E,Escherichia quinolone resistant ParE,AMR,core,POINTX,47,1.175
+parE_D476N,Escherichia quinolone resistant ParE,AMR,core,POINTX,1,0.025
+parE_E460D,Escherichia quinolone resistant ParE,AMR,core,POINTX,12,0.3
+parE_E460K,Escherichia quinolone resistant ParE,AMR,core,POINTX,15,0.375
+parE_I355T,Escherichia quinolone resistant ParE,AMR,core,POINTX,93,2.325
+parE_I464F,Escherichia quinolone resistant ParE,AMR,core,POINTX,1,0.025
+parE_I529L,Escherichia quinolone resistant ParE,AMR,core,POINTX,477,11.924999999999999
+parE_L416F,Escherichia quinolone resistant ParE,AMR,core,POINTX,123,3.075
+parE_L445H,Escherichia quinolone resistant ParE,AMR,core,POINTX,16,0.4
+parE_S458A,Escherichia quinolone resistant ParE,AMR,core,POINTX,264,6.6000000000000005
+parE_S458T,Escherichia quinolone resistant ParE,AMR,core,POINTX,5,0.125
+pcoA,multicopper oxidase PcoA,STRESS,plus,BLASTX; EXACTX; PARTIALX; PARTIAL_CONTIG_ENDX,275,6.875000000000001
+pcoB,copper-binding protein PcoB,STRESS,plus,BLASTX; EXACTX; PARTIAL_CONTIG_ENDX,273,6.825
+pcoC,copper resistance system metallochaperone PcoC,STRESS,plus,BLASTX; EXACTX,272,6.800000000000001
+pcoD,copper resistance inner membrane protein PcoD,STRESS,plus,BLASTX; EXACTX; PARTIALX; PARTIAL_CONTIG_ENDX,257,6.425
+pcoE,copper resistance system metallochaperone PcoE,STRESS,plus,BLASTX; EXACTX; PARTIAL_CONTIG_ENDX,247,6.175
+pcoR,copper response regulator transcription factor PcoR,STRESS,plus,BLASTX; EXACTX,260,6.5
+pcoS,copper resistance membrane spanning protein PcoS,STRESS,plus,BLASTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,277,6.925000000000001
+perA,BFP system transcriptional regulator PerA,VIRULENCE,plus,BLASTX; EXACTX; PARTIALX,4,0.1
+pet,serine protease autotransporter toxin Pet,VIRULENCE,plus,BLASTX; PARTIAL_CONTIG_ENDX,17,0.42500000000000004
+pic,serine protease autotransporter toxin Pic,VIRULENCE,plus,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,534,13.350000000000001
+pmrB_L10P,Escherichia colistin resistant PmrB,AMR,core,POINTX,1,0.025
+pmrB_L14R,Escherichia colistin resistant PmrB,AMR,core,POINTX,2,0.05
+pmrB_P94Q,Escherichia colistin resistant PmrB,AMR,core,POINTX,1,0.025
+pmrB_T92P,Escherichia colistin resistant PmrB,AMR,core,POINTX,1,0.025
+pmrB_V161G,Escherichia colistin resistant PmrB,AMR,core,POINTX,140,3.5000000000000004
+psi-GI,heat resistance protein PsiE-GI,STRESS,plus,BLASTX; EXACTX; PARTIALX; PARTIAL_CONTIG_ENDX,114,2.85
+ptsI_V25I,Escherichia fosfomycin resistant PtsI,AMR,core,POINTX,500,12.5
+qacE,quaternary ammonium compound efflux SMR transporter QacE,STRESS,core,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,53,1.325
+qacEdelta1,quaternary ammonium compound efflux SMR transporter QacE delta 1,STRESS,core,ALLELEX,1092,27.3
+qacL,quaternary ammonium compound efflux SMR transporter QacL,STRESS,core,EXACTX; PARTIALX; PARTIAL_CONTIG_ENDX,182,4.55
+qepA,fluoroquinolone efflux MFS transporter QepA,AMR,core,BLASTX; PARTIALX,2,0.05
+qepA1,fluoroquinolone efflux MFS transporter QepA1,AMR,core,ALLELEX,6,0.15
+qepA4,fluoroquinolone efflux MFS transporter QepA4,AMR,core,ALLELEX,3,0.075
+qepA8,fluoroquinolone efflux MFS transporter QepA8,AMR,core,ALLELEX,2,0.05
+qepA9,fluoroquinolone efflux MFS transporter QepA9,AMR,core,ALLELEX,1,0.025
+qnrA1,quinolone resistance pentapeptide repeat protein QnrA1,AMR,core,ALLELEX,8,0.2
+qnrB,QnrB family quinolone resistance pentapeptide repeat protein,AMR,core,BLASTX; PARTIAL_CONTIG_ENDX,2,0.05
+qnrB1,quinolone resistance pentapeptide repeat protein QnrB1,AMR,core,ALLELEX,5,0.125
+qnrB19,quinolone resistance pentapeptide repeat protein QnrB19,AMR,core,ALLELEX,4,0.1
+qnrB2,quinolone resistance pentapeptide repeat protein QnrB2,AMR,core,ALLELEX,2,0.05
+qnrB4,quinolone resistance pentapeptide repeat protein QnrB4,AMR,core,ALLELEX,2,0.05
+qnrB6,quinolone resistance pentapeptide repeat protein QnrB6,AMR,core,ALLELEX,3,0.075
+qnrD1,quinolone resistance pentapeptide repeat protein QnrD1,AMR,core,ALLELEX,3,0.075
+qnrS,QnrS family quinolone resistance pentapeptide repeat protein,AMR,core,PARTIALX,2,0.05
+qnrS1,quinolone resistance pentapeptide repeat protein QnrS1,AMR,core,ALLELEX,172,4.3
+qnrS11,quinolone resistance pentapeptide repeat protein QnrS11,AMR,core,ALLELEX,1,0.025
+qnrS13,quinolone resistance pentapeptide repeat protein QnrS13,AMR,core,ALLELEX,4,0.1
+qnrS2,quinolone resistance pentapeptide repeat protein QnrS2,AMR,core,ALLELEX,13,0.325
+rdmCL,spiramycin modification protein RdmCL,AMR,plus,BLASTX; EXACTX; PARTIAL_CONTIG_ENDX,26,0.65
+rhuM,cytoplasmic virulence protein RhuM,VIRULENCE,plus,BLASTX,1,0.025
+rmtB,RmtB family 16S rRNA (guanine(1405)-N(7))-methyltransferase,AMR,core,PARTIAL_CONTIG_ENDX,1,0.025
+rmtB1,16S rRNA (guanine(1405)-N(7))-methyltransferase RmtB1,AMR,core,ALLELEX,69,1.725
+rmtC,RmtC family 16S rRNA (guanine(1405)-N(7))-methyltransferase,AMR,core,EXACTX,2,0.05
+rmtF1,16S rRNA (guanine(1405)-N(7))-methyltransferase RmtF1,AMR,core,ALLELEX,1,0.025
+rpeA,serine protease autotransporter colonization factor RpeA,VIRULENCE,plus,BLASTX; EXACTX,9,0.22499999999999998
+rpoB_Q148L,Escherichia rifampin resistant RpoB,AMR,core,POINTX,1,0.025
+rpoB_V146F,Escherichia rifamycin resistant RpoB,AMR,core,POINTX,1,0.025
+rpsJ_V57L,Escherichia tetracycline/tigecycline resistant RpsJ,AMR,core,POINTX,7,0.17500000000000002
+saa,autoagglutinating adhesin Saa,VIRULENCE,plus,PARTIALX; PARTIAL_CONTIG_ENDX,2,0.05
+sat,serine protease autotransporter toxin Sat,VIRULENCE,plus,BLASTX; EXACTX; PARTIALX; PARTIAL_CONTIG_ENDX,1304,32.6
+sat2,streptothricin N-acetyltransferase Sat2,AMR,core,BLASTX; EXACTX; PARTIAL_CONTIG_ENDX,148,3.6999999999999997
+sat4,streptothricin N-acetyltransferase Sat4,AMR,core,PARTIAL_CONTIG_ENDX,1,0.025
+senB,enterotoxin production-related protein TieB,VIRULENCE,plus,BLASTX; EXACTX; PARTIAL_CONTIG_ENDX,956,23.9
+sepA,serine protease autotransporter toxin SepA,VIRULENCE,plus,BLASTX; EXACTX,33,0.8250000000000001
+sfaF,S/F1C fimbrial biogenesis usher protein SfaF/FocD,VIRULENCE,plus,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,757,18.925
+sfaS,S-fimbrial adhesin minor subunit SfaS,VIRULENCE,plus,BLASTX; EXACTX; PARTIAL_CONTIG_ENDX,175,4.375
+shsP,small heat shock protein sHSP20-GI,STRESS,plus,BLASTX; EXACTX; PARTIAL_CONTIG_ENDX,104,2.6
+sigA,serine protease autotransporter toxin SigA,VIRULENCE,plus,BLASTX; EXACTX,18,0.44999999999999996
+silA,Cu(+)/Ag(+) efflux RND transporter permease subunit SilA,STRESS,plus,BLASTX; EXACTX; PARTIAL_CONTIG_ENDX,287,7.175
+silB,Cu(+)/Ag(+) efflux RND transporter periplasmic adaptor subunit SilB,STRESS,plus,BLASTX; EXACTX; PARTIAL_CONTIG_ENDX,293,7.324999999999999
+silC,Cu(+)/Ag(+) efflux RND transporter outer membrane channel SilC,STRESS,plus,BLASTX; EXACTX; PARTIALX; PARTIAL_CONTIG_ENDX,298,7.449999999999999
+silE,silver-binding protein SilE,STRESS,plus,BLASTX; EXACTX; PARTIALX; PARTIAL_CONTIG_ENDX,292,7.3
+silF,Cu(+)/Ag(+) efflux RND transporter periplasmic metallochaperone SilF,STRESS,plus,BLASTX; EXACTX; PARTIAL_CONTIG_ENDX,295,7.375
+silP,Ag(+)-translocating P-type ATPase SilP,STRESS,plus,BLASTX; INTERNAL_STOP,277,6.925000000000001
+silR,copper/silver response regulator transcription factor SilR,STRESS,plus,BLASTX; EXACTX,297,7.425
+silS,copper/silver sensor histidine kinase SilS,STRESS,plus,BLASTX; EXACTX; PARTIALX; PARTIAL_CONTIG_ENDX,295,7.375
+soxR_G121D,Escherichia ampicillin/chloramphenicol/quinolone/rifampin/tetracycline resistant SoxR,AMR,core,POINTX,6,0.15
+soxR_R20H,Escherichia ampicillin/chloramphenicol/quinolone/rifampin/tetracycline resistant SoxR,AMR,core,POINTX,2,0.05
+soxR_S128del,Escherichia ampicillin/chloramphenicol/quinolone/rifampin/tetracycline resistant SoxR,AMR,core,POINTX,3,0.075
+soxS_A12S,Escherichia ampicillin/chloramphenicol/quinolone/rifampin/tetracycline resistant SoxS,AMR,core,POINTX,21,0.525
+sslE,lipoprotein metalloprotease SslE,VIRULENCE,plus,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,949,23.724999999999998
+sta1,heat-stable enterotoxin ST-I group a,VIRULENCE,plus,BLASTX; EXACTX,3,0.075
+stb,heat-stable enterotoxin ST-II,VIRULENCE,plus,EXACTX,3,0.075
+stx1a_operon,stx1a operon,VIRULENCE,plus,COMPLETE,7,0.17500000000000002
+stx1c_operon,stx1c operon,VIRULENCE,plus,COMPLETE,6,0.15
+stx2_operon,Partial stx2 operon,VIRULENCE,plus,PARTIAL_CONTIG_END,1,0.025
+stx2a_operon,stx2a operon,VIRULENCE,plus,COMPLETE,5,0.125
+stx2b_operon,stx2b operon,VIRULENCE,plus,COMPLETE,20,0.5
+stx2c_operon,stx2c operon,VIRULENCE,plus,COMPLETE,3,0.075
+stx2d_operon,stx2d operon,VIRULENCE,plus,COMPLETE,1,0.025
+stx2f_operon,stx2f operon,VIRULENCE,plus,COMPLETE,3,0.075
+stxA1,Shiga toxin Stx1c subunit A,VIRULENCE,plus,EXACTX,13,0.325
+stxA2,Shiga toxin Stx2b subunit A,VIRULENCE,plus,BLASTX; EXACTX; PARTIAL_CONTIG_ENDX,32,0.8
+stxB1,Shiga toxin Stx1c subunit B,VIRULENCE,plus,EXACTX,13,0.325
+stxB2,Shiga toxin Stx2b subunit B,VIRULENCE,plus,BLASTX; EXACTX,32,0.8
+sty4826,STY4826 family bacteriophage gene regulatory protein,VIRULENCE,plus,BLASTX; EXACTX,7,0.17500000000000002
+subA,subtilase AB5 cytotoxin subunit A,VIRULENCE,plus,BLASTX; EXACTX; PARTIAL_CONTIG_ENDX,22,0.5499999999999999
+subB,subtilase AB5 cytotoxin subunit B,VIRULENCE,plus,BLASTX; PARTIAL_CONTIG_ENDX,24,0.6
+sul1,sulfonamide-resistant dihydropteroate synthase Sul1,AMR,core,BLASTX; EXACTX; PARTIALX; PARTIAL_CONTIG_ENDX,1110,27.750000000000004
+sul2,sulfonamide-resistant dihydropteroate synthase Sul2,AMR,core,BLASTX; EXACTX; PARTIALX; PARTIAL_CONTIG_ENDX,1337,33.425
+sul3,sulfonamide-resistant dihydropteroate synthase Sul3,AMR,core,BLASTX; EXACTX; PARTIALX; PARTIAL_CONTIG_ENDX,199,4.9750000000000005
+tccP,Tir-cytoskeleton coupling protein TccP2,VIRULENCE,plus,BLASTX; PARTIALX; PARTIAL_CONTIG_ENDX,58,1.4500000000000002
+terA,tellurium resistance system protein TerA,STRESS,plus,BLASTX,6,0.15
+terB,tellurium resistance membrane protein TerB,STRESS,plus,EXACTX,6,0.15
+terC,tellurium resistance membrane protein TerC,STRESS,plus,BLASTX,6,0.15
+terD,tellurium resistance membrane protein TerD,STRESS,plus,BLASTX,237,5.925
+terE,tellurium resistance cAMP binding protein TerE,STRESS,plus,BLASTX,6,0.15
+terW,tellurium resistance protein TerW,STRESS,plus,BLASTX; EXACTX; PARTIAL_CONTIG_ENDX,235,5.875
+terZ,tellurium resistance-associated protein TerZ,STRESS,plus,BLASTX; EXACTX; PARTIALX; PARTIAL_CONTIG_ENDX,234,5.8500000000000005
+tet(A),tetracycline efflux MFS transporter Tet(A),AMR,core,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,1074,26.85
+tet(B),tetracycline efflux MFS transporter Tet(B),AMR,core,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,572,14.299999999999999
+tet(C),tetracycline efflux MFS transporter Tet(C),AMR,core,EXACTX,4,0.1
+tet(D),tetracycline efflux MFS transporter Tet(D),AMR,core,BLASTX; EXACTX; PARTIALX,40,1.0
+tet(G),tetracycline efflux MFS transporter Tet(G),AMR,core,EXACTX,1,0.025
+tet(M),tetracycline resistance ribosomal protection protein Tet(M),AMR,core,BLASTX; EXACTX; PARTIALX; PARTIAL_CONTIG_ENDX,80,2.0
+tet(X4),tetracycline-inactivating monooxygenase Tet(X4),AMR,core,EXACTX,3,0.075
+tir,type III secretion system LEE translocated intimin receptor Tir,VIRULENCE,plus,BLASTX; EXACTX,152,3.8
+toxB,toxin B,VIRULENCE,plus,BLASTX; INTERNAL_STOP; PARTIALX,23,0.575
+traT,conjugal transfer complement resistance protein TraT,VIRULENCE,plus,BLASTX; PARTIAL_CONTIG_ENDX,837,20.925
+trxLHR,heat resistance system thioredoxin Trx-GI,STRESS,plus,BLASTX; EXACTX; PARTIAL_CONTIG_ENDX,114,2.85
+tsh,temperature-sensitive protease autotransporter hemagglutinin Tsh,VIRULENCE,plus,BLASTX; EXACTX; PARTIALX; PARTIAL_CONTIG_ENDX,191,4.775
+uhpT_E239RfsTer14,Escherichia fosfomycin resistant UhpT,AMR,core,POINTX,14,0.35000000000000003
+uhpT_E350Q,Escherichia fosfomycin resistant UhpT,AMR,core,POINTX,1046,26.150000000000002
+uhpT_Q459Ter,Escherichia fosfomycin resistant UhpT,AMR,core,POINTX,5,0.125
+vactox,vacuolating autotransporter toxin Vat,VIRULENCE,plus,BLASTX; EXACTX; INTERNAL_STOP; PARTIALX; PARTIAL_CONTIG_ENDX,1465,36.625
+vanZ-A,glycopeptide resistance protein VanZ-A,AMR,core,PARTIAL_CONTIG_ENDX,1,0.025
+ybtP,yersiniabactin ABC transporter ATP-binding/permease protein YbtP,VIRULENCE,plus,BLASTX,2806,70.15
+ybtQ,yersiniabactin ABC transporter ATP-binding/permease protein YbtQ,VIRULENCE,plus,BLASTX; INTERNAL_STOP,2806,70.15
+yfdX1,heat resistance protein YfdX1,STRESS,plus,BLASTX; EXACTX; PARTIAL_CONTIG_ENDX,99,2.475
+yfdX2,heat resistance protein YfdX2,STRESS,plus,BLASTX; EXACTX; PARTIAL_CONTIG_ENDX,103,2.5749999999999997

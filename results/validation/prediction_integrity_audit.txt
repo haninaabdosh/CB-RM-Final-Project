@@ -1,0 +1,35 @@
+PREDICTION INTEGRITY AUDIT
+==================================================
+UTC timestamp: 2026-12-14T11:46:40.719010+00:00
+
+Prediction rows: 1,728,000
+Unique prediction genomes: 4,000
+Fold manifest rows: 24,000
+Unique experimental conditions: 432
+Condition/repeat groups: 432
+Condition/fold groups: 1,296
+
+CHECK RESULTS
+--------------------------------------------------
+PASS - No duplicate fold-manifest assignments
+PASS - Each genome belongs to one fold per repeat
+PASS - Every prediction matches its expected test fold
+PASS - Every true label matches the fold manifest
+PASS - All prediction probabilities are valid
+PASS - No duplicate condition/genome predictions
+PASS - All condition/repeat groups cover 4,000 genomes
+PASS - All condition/fold groups match expected fold sizes
+
+OVERALL RESULT: PASS
+
+INPUT FILE HASHES
+--------------------------------------------------
+results/model_experiments/predictions.csv.gz
+  Size: 11,440,388 bytes
+  SHA-256: 3775e344de78b29fc1bdef3ccd7d58d1c90dd138beb65f07c3d85d41f0805018
+processed_data/folds/random_folds_repeated_preview.csv
+  Size: 345,012 bytes
+  SHA-256: 1224c864306785ac17e9bb8ad514f1a16b07bb25db1be472dd64e8d1bc3c2169
+processed_data/folds/group_folds_repeated_preview.csv
+  Size: 345,012 bytes
+  SHA-256: 65b1a15c92157435367b362f5c5b2f7da03954d0e785d9c92e88f902a9234c9e
