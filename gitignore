@@ -1,0 +1,47 @@
+# ---- Downloaded genome assemblies ----
+raw_data/genomes/
+raw_data/test_downloads/
+fasta_gz/
+
+# ---- Large data and generated outputs ----
+raw_data/BVBRC_genome.csv
+processed_data/mash/sketches/
+processed_data/mash/*.npy
+processed_data/feature_set_b/
+processed_data/results/predictions.csv.gz
+
+# ---- Download logs ----
+# Kept tracked: successful_genomes.txt / failed_genomes.txt are evidence of the
+# 4,000-genome retrieval run and are small.
+# results/download_logs/
+
+# ---- Python environments and cache ----
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# ---- Editors and operating systems ----
+.DS_Store
+Thumbs.db
+
+# ---- AMRFinderPlus per-genome execution logs ----
+results/amrfinder_full_4000/logs/
+
+# ---- Large generated experiment outputs ----
+results/model_experiments/predictions.csv.gz
+
+# ---- Temporary files and backups ----
+tmp/
+*.backup
+
+# ---- Python caches ----
+**/__pycache__/
+.pytest_cache/
+
+# ---- Raw source archives ----
+raw_data/*.zip
+# ...but the BV-BRC metadata export IS a pipeline input: data_cleaning.py reads it
+# directly when the unzipped CSV is absent, so it stays tracked.
+!raw_data/BVBRC_genome.zip

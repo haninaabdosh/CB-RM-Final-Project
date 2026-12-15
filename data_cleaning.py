@@ -8,8 +8,15 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+import matplotlib
+matplotlib.use("Agg")          # write figures to files; never open a window (this is a script, not a notebook)
 import matplotlib.pyplot as plt
-from IPython.display import display
+
+
+def show(df):
+    """Print a table. Replaces the notebook's display(); plain text so it works in a terminal."""
+    print(df.to_string())
+    print()
 
 pd.set_option("display.max_columns", 40)
 pd.set_option("display.width", 140)
@@ -48,9 +55,9 @@ for name, df, need in [("amr", amr, req_amr_cols), ("meta", meta, req_meta_cols)
 print("AMR columns:")
 print(list(amr.columns))
 print()
-display(amr[["Genome ID", "Antibiotic", "Resistant Phenotype", "Laboratory Typing Method",
+show(amr[["Genome ID", "Antibiotic", "Resistant Phenotype", "Laboratory Typing Method",
              "Testing Standard", "Evidence"]].head(4))
-display(meta[["Genome ID", "Species", "Genome Status", "MLST", "Size", "Contigs", "BioSample Accession"]].head(4))
+show(meta[["Genome ID", "Species", "Genome Status", "MLST", "Size", "Contigs", "BioSample Accession"]].head(4))
 
 # Notebook cell 5
 # E.coli data in metadata
@@ -134,7 +141,7 @@ n = log("amr: resistant or susceptible only", a, "Genome ID", n, note="intermedi
 a = a[a["Genome ID"].notna() & (a["Genome ID"] != "")]
 n = log("amr: valid genome id", a, "Genome ID", n)
 
-pd.DataFrame(funnel)
+show(pd.DataFrame(funnel))
 
 # Notebook cell 15
 n_labels = a.groupby("Genome ID")["label"].nunique()
@@ -142,7 +149,7 @@ conflict_ids = n_labels[n_labels > 1].index
 print("genomes with conflicting labels:", len(conflict_ids))
 
 cols = ["Genome ID", "label", "Laboratory Typing Method", "Testing Standard", "Measurement Value", "PubMed"]
-display(a[a["Genome ID"].isin(conflict_ids[:5])].sort_values("Genome ID")[cols])
+show(a[a["Genome ID"].isin(conflict_ids[:5])].sort_values("Genome ID")[cols])
 
 # Notebook cell 17
 def norm_standard(x):
@@ -218,7 +225,7 @@ for col in ["year", "genome_length", "contigs", "contig_n50", "checkm_contaminat
     clean_meta[col] = pd.to_numeric(clean_meta[col], errors="coerce")
 
 print("clean_meta:", clean_meta.shape)
-display(clean_meta.head(4))
+show(clean_meta.head(4))
 
 # Notebook cell 21
 st = clean_meta["mlst"].str.extract(r"\.([^.]+)$")[0].str.strip()
@@ -239,7 +246,7 @@ print("labelled genomes with no E. coli metadata record:", len(no_ecoli_meta))
 if no_ecoli_meta:
     where = meta[meta["Genome ID"].str.strip().isin(no_ecoli_meta)][["Genome ID", "Species", "Genome Status"]]
     print("found elsewhere in the metadata file:", len(where), "of", len(no_ecoli_meta))
-    display(where)
+    show(where)
 
 merged = clean_amr.merge(clean_meta, on="genome_id", how="inner", validate="one_to_one")
 assert (merged["species"] == "Escherichia coli").all()
@@ -293,46 +300,8 @@ for x in ax:
 plt.suptitle("Labelled genomes before Quality Control (red dashed line = proposed threshold)")
 plt.tight_layout()
 plt.savefig(fig_dir / "qc_distributions.png", dpi=150)
-plt.show()
 
 # Notebook cell 27
-qc_rules = [
-    ("genome status is WGS or Complete",
-     lambda d: d["genome_status"].isin(["WGS", "Complete"]),
-     "drops plasmid and deprecated records"),
-    (f"length between {length_min/1e6:.0f} and {length_max/1e6:.0f} Mb (missing fails)",
-     lambda d: d["genome_length"].between(length_min, length_max),
-     "E. coli is about 5 Mb, outside this is a fragment or over-assembly"),
-    (f"at most {contigs_max} contigs (missing fails)",
-     lambda d: d["contigs"] <= contigs_max,
-     "very fragmented assemblies give unreliable k-mer sketches"),
-    (f"contig N50 at least {N50_min:,} bp (missing passes)",
-     lambda d: d["contig_n50"].isna() | (d["contig_n50"] >= N50_min),
-     "assembly continuity"),
-    ("genome quality flag is not Poor (missing passes)",
-     lambda d: d["genome_quality"].ne("Poor"),
-     "BV-BRC's own quality flag"),
-    (f"CheckM contamination at most {contam_max:.0f}% (missing passes)",
-     lambda d: d["checkm_contamination"].isna() | (d["checkm_contamination"] <= contam_max),
-     "mixed cultures"),
-    (f"CheckM completeness at least {complete_min:.0f}% (missing passes)",
-     lambda d: d["checkm_completeness"].isna() | (d["checkm_completeness"] >= complete_min),
-     "partial assemblies"),
-]
-
-q = merged.copy()
-for name, rule, why in qc_rules:
-    before = len(q)
-    q = q[rule(q)]
-    log("qc: " + name, q, "genome_id", before, note=why)
-
-removed = merged[~merged["genome_id"].isin(q["genome_id"])]
-print("removed by QC:", len(removed))
-print(removed["label"].value_counts().to_string())
-print(f"\nsusceptible share before QC: {(merged['label'] == 'Susceptible').mean():.1%}"
-      f" | after QC: {(q['label'] == 'Susceptible').mean():.1%}")
-
-# Notebook cell 28
 qc_rules = [
     ("genome status is WGS or Complete",
      lambda d: d["genome_status"].isin(["WGS", "Complete"]),
@@ -416,12 +385,12 @@ ax.bar(["Susceptible", "Resistant"], [n_s, n_r], color=["#4c78a8", "#e45756"])
 for i, v in enumerate([n_s, n_r]):
     ax.text(i, v, f"{v}\n({100*v/n_all:.1f}%)", ha="center", va="bottom")
 ax.set_ylabel("genomes"); ax.set_title("Natural class balance"); ax.set_ylim(0, max(n_s, n_r) * 1.2)
-plt.tight_layout(); plt.savefig(fig_dir / "class_balance.png", dpi=150); plt.show()
+plt.tight_layout(); plt.savefig(fig_dir / "class_balance.png", dpi=150)
 
 # Notebook cell 33
-print("by lab method:");           display(rate_table(cohort, "lab_method"))
-print("by testing standard:");     display(rate_table(cohort, "standard"))
-print("by number of tests per genome:"); display(rate_table(cohort, "n_tests"))
+print("by lab method:");           show(rate_table(cohort, "lab_method"))
+print("by testing standard:");     show(rate_table(cohort, "standard"))
+print("by number of tests per genome:"); show(rate_table(cohort, "n_tests"))
 
 # Notebook cell 35
 yr = cohort.dropna(subset=["year"]).copy()
@@ -435,12 +404,12 @@ big = by_year[by_year["n"] >= 20]
 ax[1].plot(big.index, big["pct_susceptible"], marker="o", color="#e45756")
 ax[1].set_ylabel("% susceptible"); ax[1].set_xlabel("collection year (years with 20+ genomes)")
 ax[0].set_title("Cohort over time")
-plt.tight_layout(); plt.savefig(fig_dir / "by_year.png", dpi=150); plt.show()
+plt.tight_layout(); plt.savefig(fig_dir / "by_year.png", dpi=150)
 
 # Notebook cell 36
 print("genomes with no country:", int(cohort["country"].isna().sum()))
 by_country = rate_table(cohort, "country", min_n=30).head(12)
-display(by_country)
+show(by_country)
 
 fig, ax = plt.subplots(figsize=(7, 4.5))
 by_country["pct_susceptible"][::-1].plot.barh(ax=ax, color="#4c78a8")
@@ -448,7 +417,7 @@ for i, (pct, n) in enumerate(zip(by_country["pct_susceptible"][::-1], by_country
     ax.text(pct + 0.5, i, f"n={n}", va="center", fontsize=8)
 ax.set_xlabel("% susceptible"); ax.set_ylabel(""); ax.set_xlim(0, 110)
 ax.set_title("Countries with 30+ genomes")
-plt.tight_layout(); plt.savefig(fig_dir / "by_country.png", dpi=150); plt.show()
+plt.tight_layout(); plt.savefig(fig_dir / "by_country.png", dpi=150)
 
 # Notebook cell 38
 known_st = cohort["st"].notna()
@@ -459,7 +428,7 @@ print(f"largest ST holds {100 * st_counts.iloc[0] / n_all:.1f}% of the cohort, "
       f"top 5 hold {100 * st_counts.iloc[:5].sum() / n_all:.1f}%")
 
 top_st = rate_table(cohort[known_st], "st").head(15)
-display(top_st)
+show(top_st)
 
 fig, ax = plt.subplots(figsize=(8, 4.5))
 top_st["pct_susceptible"][::-1].plot.barh(ax=ax, color="#4c78a8")
@@ -467,7 +436,7 @@ for i, (pct, n) in enumerate(zip(top_st["pct_susceptible"][::-1], top_st["n"][::
     ax.text(pct + 0.5, i, f"n={n}", va="center", fontsize=8)
 ax.set_xlabel("% susceptible"); ax.set_ylabel("sequence type"); ax.set_xlim(0, 110)
 ax.set_title("15 most common sequence types")
-plt.tight_layout(); plt.savefig(fig_dir / "by_st.png", dpi=150); plt.show()
+plt.tight_layout(); plt.savefig(fig_dir / "by_st.png", dpi=150)
 
 # Notebook cell 39
 fig, ax = plt.subplots(1, 3, figsize=(12, 3.8))
@@ -480,7 +449,7 @@ for x, (col, title, log_y) in zip(ax, [("genome_length", "genome length (Mb)", F
     if log_y:
         x.set_yscale("log")
     x.set_title(title)
-plt.tight_layout(); plt.savefig(fig_dir / "quality_by_label.png", dpi=150); plt.show()
+plt.tight_layout(); plt.savefig(fig_dir / "quality_by_label.png", dpi=150)
 
 print("medians by label:")
 print(cohort.groupby("label")[["genome_length", "contigs", "contig_n50"]].median().round(0).to_string())
@@ -500,13 +469,13 @@ for p in targets:
                  "susceptible at common size": s,
                  "resistant at common size": common_n - s})
 feas = pd.DataFrame(rows)
-display(feas)
+show(feas)
 print(f"common training size that works for all four shares: about {common_n}")
 print("(this is a random-split estimate; lineage-aware folds are uneven, so we re-check in notebook 03)")
 
 # Notebook cell 44
 funnel_df = pd.DataFrame(funnel)
-display(funnel_df)
+show(funnel_df)
 
 cohort = cohort.sort_values("genome_id").reset_index(drop=True)
 mlst_known = cohort["st"].notna()

@@ -1,0 +1,8 @@
+# Allowed libraries for this project (proposal section 6.4).
+# Nothing outside this list without agreeing it first.
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+imbalanced-learn>=0.12
+matplotlib>=3.8
