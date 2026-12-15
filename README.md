@@ -6,7 +6,7 @@ output:
     toc_depth: 2
 ---
 
-A computational biology and machine-learning project investigating how antimicrobial-resistance annotations, class imbalance, and bacterial population structure influence the prediction of ciprofloxacin susceptibility in *Escherichia coli*.
+A reproducible computational biology and machine-learning project investigating how antimicrobial-resistance annotations, class imbalance, and bacterial population structure influence the prediction of ciprofloxacin susceptibility in *Escherichia coli*.
 
 > **Project status:** Academic research project. Results are retrospective computational analyses, not a clinical diagnostic tool or validated clinical decision-support system.
 

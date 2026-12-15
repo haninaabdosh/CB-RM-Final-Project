@@ -1,0 +1,40 @@
+Make data cleaning portable, fix duplicate QC logging, remove superseded files
+
+data_cleaning.py runs correctly where IPython is installed, but it is tied to a
+notebook environment and it logs its QC rules twice:
+
+- replace the IPython.display dependency with a plain show() helper, so the
+  script also runs in a terminal without IPython
+- set the matplotlib Agg backend and drop six blocking plt.show() calls
+- delete the duplicated qc_rules block, which logged all seven assembly
+  quality filters twice
+
+Verified: clean_dataset.csv, cohort_summary.csv and genome_ids_to_download.csv
+are byte-identical after the change. The cohort is unaffected; only the audit
+log changes. funnel.csv goes from 28 to 21 rows and qc_thresholds.csv from 15
+to 8, removing the duplicate entries.
+
+Add requirements.txt, which the submission requires and which was missing.
+
+Remove superseded scripts, each replaced by the experiments/ pipeline:
+run_experiments.py, make_results.py, make_folds.py, build_feature_matrix.py,
+extract_amr_features.py. None is referenced by any remaining script.
+
+Remove superseded data: processed_data/folds_original (the earlier 5-fold
+design), root figures/ (stale duplicates of processed_data/figures),
+results/amrfinder_pilot, results/amrfinder_pilot_20, results/mash_test,
+processed_data/test_amr_features.csv.
+
+Untrack files .gitignore already covers but that predate the rule:
+raw_data/test_downloads and 340 per-genome AMRFinderPlus logs. Both stay on
+disk; only git stops tracking them.
+
+Keep a single README. README.md and README.MD collide on case-insensitive
+filesystems, so the 944-line version is kept under the canonical name. Added
+section 15.1 with the actual run order, including the experiments/ sequence
+that neither README documented, and removed the stale file references from
+section 13.
+
+.gitignore: stop ignoring raw_data/BVBRC_genome.zip, which data_cleaning.py
+reads as its metadata source when the unzipped CSV is absent, and
+results/download_logs, which is evidence of the retrieval run.
